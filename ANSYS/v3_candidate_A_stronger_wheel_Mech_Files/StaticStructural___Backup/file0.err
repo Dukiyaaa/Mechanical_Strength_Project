@@ -1,0 +1,18 @@
+/COM,ANSYS RELEASE 2024 R2           BUILD 24.2      UP20240603       23:52:35
+
+ *** WARNING ***                         CP =       1.453   TIME= 23:52:36
+ Element shape checking is currently inactive.  Issue SHPP,ON or         
+ SHPP,WARN to reactivate, if desired.                                    
+
+ *** WARNING ***                         CP =       3.141   TIME= 23:52:37
+ Overconstraint may occur for Lagrange multiplier or MPC based contact   
+ algorithm.                                                              
+
+ *** WARNING ***                         CP =       3.141   TIME= 23:52:37
+ Certain contact elements (for example 26542 & 25453) overlap with       
+ other.                                                                  
+
+ *** WARNING ***                         CP =       5.406   TIME= 23:52:38
+ Multiple constraints have been applied on degree of freedom 1 of        
+ contact node 28037.  The program will remove certain internal MPCs.     
+ Please check the model carefully.                                       

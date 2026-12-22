@@ -1,0 +1,81 @@
+{
+  "schema": "v3 ANSYS RST extraction v1, 2026-12-23",
+  "units": {
+    "stress": "MPa",
+    "plastic_strain": "m/m",
+    "coordinates": "m"
+  },
+  "stress_definition": "principal_nodal_stress()[:,4]; SEQV nodal-averaged equivalent stress, RST result-set final index3/time1.0",
+  "plastic_definition": "nodal_plastic_strain()[:,6]; accumulated equivalent plastic strain (PE23/PE_EQV), RST final index3/time1.0",
+  "part_mapping": "VTK structural cell types [10,12], cell_data ansys_material_type: 1=shaft+stud,2=wheel,3=nut,4=key; confirmed by geometry/extents",
+  "source_properties": "Max values independently match visible Mechanical legends: coarse SEQV426.221MPa & PEEQ0.00041576; refined SEQV480.0909MPa; candA SEQV1032.331MPa. Displacement from RST not exported: reader v0.56 gave nonphysical fill values; only coarse GUI-verified displacement is recorded.",
+  "coarse_S355J": {
+    "label": "初网基线 / S355J",
+    "rst_sha256": "5bc70cf3bd04c668badba254067738dfdc22a631e8d39dfb275f374cad467fe5",
+    "rst_bytes": 16646144,
+    "solve_out_sha256": "9c5e772339124e186348632eb8a10501cf389b301d6b1ced28cbf9a8c13a8bd2",
+    "structural_nodes": 16051,
+    "structural_elements": 7793,
+    "tetra10_cells": 7729,
+    "hex20_cells": 64,
+    "contact_surface_and_other_cells": 4067,
+    "rst_grid_points_including_reader_extras": 16053,
+    "times": [
+      0.2,
+      0.4,
+      0.7000000000000001,
+      1.0
+    ],
+    "wheel_material_reported": "Structural steel, S355J (ANSYS library)",
+    "wheel_E_MPa": null,
+    "wheel_yield_MPa_nominal_reference": 355.0,
+    "wheel_uts_MPa": null,
+    "strength_note": "车轮屈服取名义参考值355 MPa；不是本机库卡片精确查询值。PEEQ>0确认求解中发生屈服。"
+  },
+  "refined_S355J": {
+    "label": "局部加密 / S355J",
+    "rst_sha256": "1c884951e274f08318a455cd68bf004c05a15340185b780f38fcbd6cba13349c",
+    "rst_bytes": 29163520,
+    "solve_out_sha256": "dfce170511a079b8fd0c3c9c87a294f6551b82575065416b4ecd0ed367ed8d38",
+    "structural_nodes": 28363,
+    "structural_elements": 14155,
+    "tetra10_cells": 14091,
+    "hex20_cells": 64,
+    "contact_surface_and_other_cells": 5227,
+    "rst_grid_points_including_reader_extras": 28365,
+    "times": [
+      0.2,
+      0.4,
+      0.7000000000000001,
+      1.0
+    ],
+    "wheel_material_reported": "Structural steel, S355J (ANSYS library)",
+    "wheel_E_MPa": null,
+    "wheel_yield_MPa_nominal_reference": 355.0,
+    "wheel_uts_MPa": null,
+    "strength_note": "车轮名义屈服参考355 MPa；PEEQ>0确认求解中发生屈服。"
+  },
+  "candidateA_4140": {
+    "label": "候选A / 车轮4140",
+    "rst_sha256": "ab485b3f33fb1e996722be15e267ff450513802c0a825ca25769c94e5311aa32",
+    "rst_bytes": 29032448,
+    "solve_out_sha256": "a77db6930ded216936a309309b305e817559208ddd329367f70b4ee053c4b4e9",
+    "structural_nodes": 28363,
+    "structural_elements": 14155,
+    "tetra10_cells": 14091,
+    "hex20_cells": 64,
+    "contact_surface_and_other_cells": 5227,
+    "rst_grid_points_including_reader_extras": 28365,
+    "times": [
+      0.2,
+      0.4,
+      0.7000000000000001,
+      1.0
+    ],
+    "wheel_material_reported": "Low alloy steel, 4140, hardened & tempered at 205°C (user screenshot)",
+    "wheel_E_MPa": 212450.0,
+    "wheel_yield_MPa_nominal_reference": 1634.0,
+    "wheel_uts_MPa": 1764.0,
+    "strength_note": "E=2.1245e11 Pa、屈服1.634e9 Pa、抗拉1.764e9 Pa来自用户材料界面截图。"
+  }
+}

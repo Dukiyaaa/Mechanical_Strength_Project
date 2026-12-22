@@ -1,0 +1,1956 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EngineeringData version="24.2.0.202" versiondate="2024/5/13 17:34:00">
+  <Notes>
+  </Notes>
+  <Materials>
+    <MatML_Doc>
+      <Material>
+        <Glossary>
+          <Term>
+            <Name>Low alloy steel, 4340, hardened &amp; temper at 315°C</Name>
+            <Synonym>16341</Synonym>
+            <Synonym>34CrNiMo6</Synonym>
+            <Synonym>35NiCrMo7 to UNE 36012</Synonym>
+            <Synonym>36HNM</Synonym>
+            <Synonym>4 to ISO 683-8</Synonym>
+            <Synonym>40 NI CR MO 7</Synonym>
+            <Synonym>40CrNiMo</Synonym>
+            <Synonym>40CrNiMoA</Synonym>
+            <Synonym>40KHN2MA</Synonym>
+            <Synonym>40KHN2MA (40KHNMA)</Synonym>
+            <Synonym>40Ni2Cr1Mo28</Synonym>
+            <Synonym>40Ni6Cr4Mo2</Synonym>
+            <Synonym>40Ni6Cr4Mo2A</Synonym>
+            <Synonym>40Ni6Cr4Mo2R</Synonym>
+            <Synonym>40Ni6Cr4Mo3</Synonym>
+            <Synonym>40Ni6Cr4Mo3A</Synonym>
+            <Synonym>40NiCrMo7 to UNE 36012</Synonym>
+            <Synonym>40NiCrMo7 to UNI 5332</Synonym>
+            <Synonym>40NiCrMo7 to UNI 7845</Synonym>
+            <Synonym>40NiCrMo7 to UNI 7874</Synonym>
+            <Synonym>40NiCrMo73 to DIN</Synonym>
+            <Synonym>40NiCrMo7KB to UNI 7356</Synonym>
+            <Synonym>41NiCrMo7E to ISO 4954</Synonym>
+            <Synonym>4337</Synonym>
+            <Synonym>4337 to ASTM A519</Synonym>
+            <Synonym>4340</Synonym>
+            <Synonym>4340 to AS 1444</Synonym>
+            <Synonym>4340 to ASTM A29/A29M</Synonym>
+            <Synonym>4340 to ASTM A322-91</Synonym>
+            <Synonym>4340 to ASTM A331-95</Synonym>
+            <Synonym>4340 to ASTM A519</Synonym>
+            <Synonym>4340 to ASTM A752/A752M</Synonym>
+            <Synonym>4340 to ASTM A829/A829M</Synonym>
+            <Synonym>4340 to COPANT 334</Synonym>
+            <Synonym>4340 to COPANT 514</Synonym>
+            <Synonym>4340 to DoD-F-24669/1</Synonym>
+            <Synonym>4340 to FED QQ-S-626C</Synonym>
+            <Synonym>4340 to NMX-B-203-SCFI</Synonym>
+            <Synonym>4340 to NMX-B-300</Synonym>
+            <Synonym>4340 to SAE J404</Synonym>
+            <Synonym>4340H</Synonym>
+            <Synonym>4340H to AS 1444</Synonym>
+            <Synonym>4340H to ASTM A304</Synonym>
+            <Synonym>4340H to ASTM A331-95</Synonym>
+            <Synonym>4340H to NMX-B-268</Synonym>
+            <Synonym>4340H to NMX-B-300</Synonym>
+            <Synonym>4340H to SAE J1268</Synonym>
+            <Synonym>45KHN2MFA</Synonym>
+            <Synonym>4A to ISO 683-8</Synonym>
+            <Synonym>4b to ISO 683-8</Synonym>
+            <Synonym>817M40</Synonym>
+            <Synonym>818M40</Synonym>
+            <Synonym>A-1270</Synonym>
+            <Synonym>A-1272</Synonym>
+            <Synonym>B23 to ASTM A540/A540M</Synonym>
+            <Synonym>B24 to ASTM A540/A540M</Synonym>
+            <Synonym>Class 1B Grade 1</Synonym>
+            <Synonym>Class 1B Grade 1 to ASTM A649/A649M-99</Synonym>
+            <Synonym>Class 1B Grade 2</Synonym>
+            <Synonym>Class 1B Grade 2 to ASTM A649/A649M-99</Synonym>
+            <Synonym>Crometex No. 1</Synonym>
+            <Synonym>E4337 to ASTM A519</Synonym>
+            <Synonym>E4340</Synonym>
+            <Synonym>E4340 to ASTM A29/A29M</Synonym>
+            <Synonym>E4340 to ASTM A322-91</Synonym>
+            <Synonym>E4340 to ASTM A331-95</Synonym>
+            <Synonym>E4340 to ASTM A519</Synonym>
+            <Synonym>E4340 to ASTM A752/A752M</Synonym>
+            <Synonym>E4340 to ASTM A829/A829M</Synonym>
+            <Synonym>E4340 to COPANT 514</Synonym>
+            <Synonym>E4340 to NMX-B-203-SCFI</Synonym>
+            <Synonym>E4340 to NMX-B-300</Synonym>
+            <Synonym>E4340 to SAE J404</Synonym>
+            <Synonym>E4340 to SAE J770</Synonym>
+            <Synonym>E4340H to NMX-B-268</Synonym>
+            <Synonym>E4340H to NMX-B-300</Synonym>
+            <Synonym>F.1270 to UNE 36012</Synonym>
+            <Synonym>F.1272 to UNE 36012</Synonym>
+            <Synonym>FERROVAC 4340</Synonym>
+            <Synonym>G43400 to ASTM A1031</Synonym>
+            <Synonym>G43400 to ASTM A506</Synonym>
+            <Synonym>G43400 to MIL-S-46059</Synonym>
+            <Synonym>G43406 to ASTM A1031</Synonym>
+            <Synonym>Grade 7 to ASTM A646-95</Synonym>
+            <Synonym>Grade L to ASTM A372/A372M</Synonym>
+            <Synonym>IRAM 4340 to IAS</Synonym>
+            <Synonym>L43 to ASTM A320/A320M</Synonym>
+            <Synonym>Lescalloy 4340 Vac-Arc</Synonym>
+            <Synonym>Nickelvac 4340</Synonym>
+            <Synonym>Pompey 4.340</Synonym>
+            <Synonym>SNB23-1</Synonym>
+            <Synonym>SNB23-1 to JIS G4108</Synonym>
+            <Synonym>SNB23-2 to JIS G4108</Synonym>
+            <Synonym>SNB23-3 to JIS G4108</Synonym>
+            <Synonym>SNB23-4 to JIS G4108</Synonym>
+            <Synonym>SNB23-5 to JIS G4108</Synonym>
+            <Synonym>SNB24-1 to JIS G4108</Synonym>
+            <Synonym>SNB24-2</Synonym>
+            <Synonym>SNB24-2 to JIS G4108</Synonym>
+            <Synonym>SNB24-3</Synonym>
+            <Synonym>SNB24-3 to JIS G4108</Synonym>
+            <Synonym>SNB24-4</Synonym>
+            <Synonym>SNB24-4 to JIS G4108</Synonym>
+            <Synonym>SNB24-5</Synonym>
+            <Synonym>SNB24-5 to JIS G4108</Synonym>
+            <Synonym>SNCM 439</Synonym>
+            <Synonym>SNCM 439 to JIS G4053</Synonym>
+            <Synonym>SNCM 439 to KS D 3709</Synonym>
+            <Synonym>SNCM439 to JIS G4103</Synonym>
+            <Synonym>SNCM439RCH to JIS G3509-1</Synonym>
+            <Synonym>SNCM447RCH</Synonym>
+            <Synonym>SNCM8 to JIS G4103</Synonym>
+            <Synonym>UNS G43370</Synonym>
+            <Synonym>UNS G43376</Synonym>
+            <Synonym>UNS G43400</Synonym>
+            <Synonym>UNS G43406</Synonym>
+            <Synonym>UNS H43400</Synonym>
+            <Synonym>UNS H43406</Synonym>
+            <Synonym>UNS K24040</Synonym>
+            <Synonym>UNS K24045</Synonym>
+            <Synonym>UNS K24055</Synonym>
+            <Synonym>UNS K24064</Synonym>
+            <Synonym>Vasco 4340</Synonym>
+            <Synonym>Vm-40</Synonym>
+          </Term>
+        </Glossary>
+        <BulkDetails>
+          <Name>Low alloy steel, 4340, hardened &amp; temper at 315°C</Name>
+          <Description>Low alloy steel, AISI 4340, oil quenched &amp; tempered at 315°C
+&lt;br&gt;&lt;br&gt;Data compiled by &lt;exta href="https://www.ansys.com/products/materials"&gt;Ansys Granta&lt;/exta&gt;, incorporating various sources including JAHM and MagWeb.
+&lt;br&gt;ANSYS, Inc. provides no warranty for this data.</Description>
+          <Class>
+            <Name>Metals - ferrous</Name>
+          </Class>
+          <Subclass>
+            <Name>Low alloy steels</Name>
+          </Subclass>
+          <PropertyData property="pr0">
+            <Data format="string">-</Data>
+            <ParameterValue parameter="pa0" format="float">
+              <Data>204</Data>
+              <Qualifier name="Variable Type">Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa1" format="float">
+              <Data>204</Data>
+              <Qualifier name="Variable Type">Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa2" format="float">
+              <Data>204</Data>
+              <Qualifier name="Variable Type">Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa3" format="string">
+              <Data>Appearance</Data>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr1">
+            <Data format="string">-</Data>
+            <ParameterValue parameter="pa4" format="float">
+              <Data>1</Data>
+              <Qualifier name="Variable Type">Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa3" format="string">
+              <Data>Appearance</Data>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr2">
+            <Data format="string">-</Data>
+            <ParameterValue parameter="pa5" format="float">
+              <Data>1</Data>
+              <Qualifier name="Variable Type">Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa3" format="string">
+              <Data>Appearance</Data>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr3">
+            <Data format="string">-</Data>
+            <Qualifier name="Field Variable Compatible">Temperature</Qualifier>
+            <ParameterValue parameter="pa6" format="string">
+              <Data>Interpolation Options</Data>
+              <Qualifier name="AlgorithmType">Linear Multivariate (Qhull)</Qualifier>
+              <Qualifier name="Normalized">True</Qualifier>
+              <Qualifier name="Cached">True</Qualifier>
+              <Qualifier name="ExtrapolationType">Projection to the Bounding Box</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa7" format="float">
+              <Data>7850</Data>
+              <Qualifier name="Variable Type">Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa8" format="float">
+              <Data>23</Data>
+              <Qualifier name="Variable Type">Independent</Qualifier>
+              <Qualifier name="Field Variable">Temperature</Qualifier>
+              <Qualifier name="Default Data">23</Qualifier>
+              <Qualifier name="Field Units">C</Qualifier>
+              <Qualifier name="Upper Limit">1220</Qualifier>
+              <Qualifier name="Lower Limit">-270.1</Qualifier>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr4">
+            <Data format="string">-</Data>
+            <Qualifier name="Behavior">Isotropic</Qualifier>
+            <Qualifier name="Derive from">Young's Modulus and Poisson's Ratio</Qualifier>
+            <Qualifier name="Field Variable Compatible">Temperature</Qualifier>
+            <ParameterValue parameter="pa6" format="string">
+              <Data>Interpolation Options</Data>
+              <Qualifier name="AlgorithmType">Linear Multivariate (Qhull)</Qualifier>
+              <Qualifier name="Normalized">True</Qualifier>
+              <Qualifier name="Cached">True</Qualifier>
+              <Qualifier name="ExtrapolationType">Projection to the Bounding Box</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa9" format="float">
+              <Data>221800000000,219400000000,215100000000,211200000000,206400000000,199200000000,189600000000,177600000000,163300000000,146600000000,129900000000,122800000000,115600000000,108500000000,101300000000</Data>
+              <Qualifier name="Variable Type">Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa10" format="float">
+              <Data>0.29,0.29,0.29,0.29,0.29,0.29,0.29,0.29,0.29,0.29,0.29,0.29,0.29,0.29,0.29</Data>
+              <Qualifier name="Variable Type">Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa11" format="float">
+              <Data>176031746031.746,174126984126.984,170714285714.286,167619047619.048,163809523809.524,158095238095.238,150476190476.19,140952380952.381,129603174603.175,116349206349.206,103095238095.238,97460317460.3174,91746031746.0317,86111111111.1111,80396825396.8254</Data>
+              <Qualifier name="Variable Type">Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa12" format="float">
+              <Data>85968992248.062,85038759689.9225,83372093023.2558,81860465116.2791,80000000000,77209302325.5814,73488372093.0233,68837209302.3256,63294573643.4109,56821705426.3566,50348837209.3023,47596899224.8062,44806201550.3876,42054263565.8915,39263565891.4729</Data>
+              <Qualifier name="Variable Type">Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa8" format="float">
+              <Data>-260.2,-154.4,-48.72,56.99,162.7,268.4,374.1,479.9,585.6,691.3,797,902.7,1008,1114,1220</Data>
+              <Qualifier name="Variable Type">Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent</Qualifier>
+              <Qualifier name="Field Variable">Temperature</Qualifier>
+              <Qualifier name="Default Data">23</Qualifier>
+              <Qualifier name="Field Units">C</Qualifier>
+              <Qualifier name="Upper Limit">1220</Qualifier>
+              <Qualifier name="Lower Limit">-270.1</Qualifier>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr5">
+            <Data format="string">-</Data>
+            <Qualifier name="Definition">Multilinear</Qualifier>
+            <ParameterValue parameter="pa13" format="float">
+              <Data>1656000000,1694000000,1730000000,1741000000,1751000000,1759000000,1768000000,1777000000,1785000000,1794000000,1802000000,1811000000,1820000000,1828000000,1837000000,1845000000,1854000000,1863000000,1871000000,1880000000</Data>
+              <Qualifier name="Variable Type">Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa14" format="float">
+              <Data>0,0.003421,0.006842,0.01026,0.01368,0.01711,0.02053,0.02395,0.02737,0.03079,0.03421,0.03763,0.04105,0.04447,0.04789,0.05132,0.05474,0.05816,0.06158,0.065</Data>
+              <Qualifier name="Variable Type">Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa8" format="float">
+              <Data>20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20</Data>
+              <Qualifier name="Variable Type">Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent</Qualifier>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr6">
+            <Data format="string">-</Data>
+            <Qualifier name="Interpolation">Semi-Log</Qualifier>
+            <Qualifier name="Field Variable Compatible">Mean Stress</Qualifier>
+            <ParameterValue parameter="pa15" format="float">
+              <Data>1178000000,1091000000,1011000000,936700000,868400000,805200000,746700000,692400000,642100000,595400000,552200000,702400000,670400000,639100000,608700000,579100000,550200000,522200000,495000000,468700000,443400000,418900000,389700000,379600000,369300000,358900000,348400000,337700000,326900000,316000000,305000000,294000000,283000000</Data>
+              <Qualifier name="Variable Type">Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa16" format="float">
+              <Data>1000,3162,10000,31620,100000,316200,1000000,3162000,10000000,31620000,100000000,1000,3162,10000,31620,100000,316200,1000000,3162000,10000000,31620000,100000000,1000,3162,10000,31620,100000,316200,1000000,3162000,10000000,31620000,100000000</Data>
+              <Qualifier name="Variable Type">Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa17" format="float">
+              <Data>-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,0,0,0,0,0,0,0,0,0,0,0,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5</Data>
+              <Qualifier name="Variable Type">Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent</Qualifier>
+              <Qualifier name="Field Variable">R-Ratio</Qualifier>
+              <Qualifier name="Default Data">-1</Qualifier>
+              <Qualifier name="Upper Limit">0.5</Qualifier>
+              <Qualifier name="Lower Limit">-1</Qualifier>
+              <Qualifier name="Field Units">
+              </Qualifier>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr7">
+            <Data format="string">-</Data>
+            <ParameterValue parameter="pa20" format="float">
+              <Data>1579000000</Data>
+              <Qualifier name="Variable Type">Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa8" format="float">
+              <Data>23</Data>
+              <Qualifier name="Variable Type">Independent</Qualifier>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr8">
+            <Data format="string">-</Data>
+            <ParameterValue parameter="pa21" format="float">
+              <Data>1756000000</Data>
+              <Qualifier name="Variable Type">Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa8" format="float">
+              <Data>23</Data>
+              <Qualifier name="Variable Type">Independent</Qualifier>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr9">
+            <Data format="string">-</Data>
+            <Qualifier name="Definition">Secant</Qualifier>
+            <Qualifier name="Behavior">Isotropic</Qualifier>
+            <Qualifier name="Field Variable Compatible">Temperature</Qualifier>
+            <ParameterValue parameter="pa6" format="string">
+              <Data>Interpolation Options</Data>
+              <Qualifier name="AlgorithmType">Linear Multivariate (Qhull)</Qualifier>
+              <Qualifier name="Normalized">True</Qualifier>
+              <Qualifier name="Cached">True</Qualifier>
+              <Qualifier name="ExtrapolationType">Projection to the Bounding Box</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa22" format="float">
+              <Data>6.869e-06,7.705e-06,8.48e-06,9.196e-06,9.855e-06,1.046e-05,1.101e-05,1.15e-05,1.194e-05,1.234e-05,1.268e-05,1.298e-05,1.323e-05,1.343e-05,1.36e-05,1.372e-05,1.38e-05,1.384e-05,1.385e-05,1.382e-05,1.375e-05,1.365e-05,1.352e-05,1.336e-05,1.317e-05,1.25e-05,1.084e-05,1.078e-05,1.101e-05,1.158e-05</Data>
+              <Qualifier name="Variable Type">Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa8" format="float">
+              <Data>-270.1,-230.8,-191.5,-152.2,-112.9,-73.6,-34.29,5.022,44.33,83.64,123,162.3,201.6,240.9,280.2,319.5,358.8,398.1,437.4,476.7,516.1,555.4,594.7,634,673.3,712.6,751.9,791.2,830.5,869.9</Data>
+              <Qualifier name="Variable Type">Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent</Qualifier>
+              <Qualifier name="Field Variable">Temperature</Qualifier>
+              <Qualifier name="Default Data">23</Qualifier>
+              <Qualifier name="Field Units">C</Qualifier>
+              <Qualifier name="Upper Limit">1220</Qualifier>
+              <Qualifier name="Lower Limit">-270.1</Qualifier>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr10">
+            <Data format="string">-</Data>
+            <Qualifier name="Definition">Secant</Qualifier>
+            <Qualifier name="Behavior">Isotropic</Qualifier>
+            <ParameterValue parameter="pa23" format="float">
+              <Data>20</Data>
+              <Qualifier name="Variable Type">Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa3" format="string">
+              <Data>Coefficient of Thermal Expansion</Data>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr11">
+            <Data format="string">-</Data>
+            <Qualifier name="Behavior">Isotropic</Qualifier>
+            <Qualifier name="Field Variable Compatible">Temperature</Qualifier>
+            <ParameterValue parameter="pa6" format="string">
+              <Data>Interpolation Options</Data>
+              <Qualifier name="AlgorithmType">Linear Multivariate (Qhull)</Qualifier>
+              <Qualifier name="Normalized">True</Qualifier>
+              <Qualifier name="Cached">True</Qualifier>
+              <Qualifier name="ExtrapolationType">Projection to the Bounding Box</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa24" format="float">
+              <Data>30.21,35.46,39.07,41.28,42.31,42.37,41.69,40.51,39.03,37.5</Data>
+              <Qualifier name="Variable Type">Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa8" format="float">
+              <Data>-150.2,-73.48,3.183,79.85,156.5,233.2,309.9,386.5,463.2,539.9</Data>
+              <Qualifier name="Variable Type">Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent</Qualifier>
+              <Qualifier name="Field Variable">Temperature</Qualifier>
+              <Qualifier name="Default Data">23</Qualifier>
+              <Qualifier name="Field Units">C</Qualifier>
+              <Qualifier name="Upper Limit">1220</Qualifier>
+              <Qualifier name="Lower Limit">-270.1</Qualifier>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr12">
+            <Data format="string">-</Data>
+            <Qualifier name="Definition">Constant Pressure</Qualifier>
+            <Qualifier name="Field Variable Compatible">Temperature</Qualifier>
+            <Qualifier name="Symbol">Cᵨ</Qualifier>
+            <ParameterValue parameter="pa6" format="string">
+              <Data>Interpolation Options</Data>
+              <Qualifier name="AlgorithmType">Linear Multivariate (Qhull)</Qualifier>
+              <Qualifier name="Normalized">True</Qualifier>
+              <Qualifier name="Cached">True</Qualifier>
+              <Qualifier name="ExtrapolationType">Projection to the Bounding Box</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa25" format="float">
+              <Data>478.3</Data>
+              <Qualifier name="Variable Type">Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa8" format="float">
+              <Data>23</Data>
+              <Qualifier name="Variable Type">Independent</Qualifier>
+              <Qualifier name="Field Variable">Temperature</Qualifier>
+              <Qualifier name="Default Data">23</Qualifier>
+              <Qualifier name="Field Units">C</Qualifier>
+              <Qualifier name="Upper Limit">1220</Qualifier>
+              <Qualifier name="Lower Limit">-270.1</Qualifier>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr13">
+            <Data format="string">-</Data>
+            <Qualifier name="Behavior">Isotropic</Qualifier>
+            <ParameterValue parameter="pa26" format="float">
+              <Data>2.205e-07</Data>
+              <Qualifier name="Variable Type">Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa8" format="float">
+              <Data>23</Data>
+              <Qualifier name="Variable Type">Independent</Qualifier>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr14">
+            <Data format="string">-</Data>
+            <Qualifier name="MaterialElectromagneticProperties">False</Qualifier>
+            <Qualifier name="Display">False</Qualifier>
+          </PropertyData>
+          <PropertyData property="pr15">
+            <Data format="string">-</Data>
+            <Qualifier name="guid">7ffccf73-6624-4cc7-bb63-91ef96aa486b</Qualifier>
+            <Qualifier name="Display">False</Qualifier>
+          </PropertyData>
+          <PropertyData property="pr16">
+            <Data format="string">-</Data>
+            <Qualifier name="Data version">1</Qualifier>
+            <Qualifier name="Data link version">1</Qualifier>
+            <Qualifier name="Database key">Main</Qualifier>
+            <Qualifier name="History guid">7ffccf73-6624-4cc7-bb63-91ef96aa486b</Qualifier>
+            <Qualifier name="Version guid">7ffccf73-6624-4cc7-bb63-91ef96aa486b</Qualifier>
+            <Qualifier name="Model guid">4E957B12-2E45-44E6-9185-4C722C2A9A78</Qualifier>
+            <Qualifier name="Model version">0</Qualifier>
+            <Qualifier name="Granta data">True</Qualifier>
+            <Qualifier name="Granta Material Data for Simulation">True</Qualifier>
+            <Qualifier name="Display">False</Qualifier>
+          </PropertyData>
+          <PropertyData property="pr17">
+            <Data format="string">-</Data>
+            <Qualifier name="Stateless Name">Low alloy steel</Qualifier>
+            <Qualifier name="State">Solid</Qualifier>
+            <Qualifier name="Is Default State">true</Qualifier>
+            <Qualifier name="Display">False</Qualifier>
+          </PropertyData>
+        </BulkDetails>
+      </Material>
+      <Material>
+        <Glossary>
+          <Term>
+            <Name>Structural steel, S355J</Name>
+            <Synonym>Q345R</Synonym>
+            <Synonym>SA/GB 713</Synonym>
+            <Synonym>UNE 36087 A52RAII</Synonym>
+            <Synonym>A52RBII</Synonym>
+            <Synonym>A52RCII</Synonym>
+          </Term>
+        </Glossary>
+        <BulkDetails>
+          <Name>Structural steel, S355J</Name>
+          <Description>Structural steel, S355J, wrought
+&lt;br&gt;&lt;br&gt;Data compiled by &lt;exta href="https://www.ansys.com/products/materials"&gt;Ansys Granta&lt;/exta&gt;, incorporating various sources including JAHM and MagWeb.
+&lt;br&gt;ANSYS, Inc. provides no warranty for this data.</Description>
+          <Class>
+            <Name>Metals - ferrous</Name>
+          </Class>
+          <Subclass>
+            <Name>Microalloy and high strength steels</Name>
+          </Subclass>
+          <PropertyData property="pr0">
+            <Data format="string">-</Data>
+            <ParameterValue parameter="pa0" format="float">
+              <Data>196</Data>
+              <Qualifier name="Variable Type">Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa1" format="float">
+              <Data>196</Data>
+              <Qualifier name="Variable Type">Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa2" format="float">
+              <Data>196</Data>
+              <Qualifier name="Variable Type">Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa3" format="string">
+              <Data>Appearance</Data>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr1">
+            <Data format="string">-</Data>
+            <ParameterValue parameter="pa4" format="float">
+              <Data>0.9</Data>
+              <Qualifier name="Variable Type">Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa3" format="string">
+              <Data>Appearance</Data>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr2">
+            <Data format="string">-</Data>
+            <ParameterValue parameter="pa5" format="float">
+              <Data>1</Data>
+              <Qualifier name="Variable Type">Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa3" format="string">
+              <Data>Appearance</Data>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr3">
+            <Data format="string">-</Data>
+            <Qualifier name="Field Variable Compatible">Temperature</Qualifier>
+            <ParameterValue parameter="pa6" format="string">
+              <Data>Interpolation Options</Data>
+              <Qualifier name="AlgorithmType">Linear Multivariate (Qhull)</Qualifier>
+              <Qualifier name="Normalized">True</Qualifier>
+              <Qualifier name="Cached">True</Qualifier>
+              <Qualifier name="ExtrapolationType">Projection to the Bounding Box</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa7" format="float">
+              <Data>7835</Data>
+              <Qualifier name="Variable Type">Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa8" format="float">
+              <Data>23</Data>
+              <Qualifier name="Variable Type">Independent</Qualifier>
+              <Qualifier name="Field Variable">Temperature</Qualifier>
+              <Qualifier name="Default Data">23</Qualifier>
+              <Qualifier name="Field Units">C</Qualifier>
+              <Qualifier name="Upper Limit">1220</Qualifier>
+              <Qualifier name="Lower Limit">-270.1</Qualifier>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr4">
+            <Data format="string">-</Data>
+            <Qualifier name="Behavior">Isotropic</Qualifier>
+            <Qualifier name="Derive from">Young's Modulus and Poisson's Ratio</Qualifier>
+            <Qualifier name="Field Variable Compatible">Temperature</Qualifier>
+            <ParameterValue parameter="pa6" format="string">
+              <Data>Interpolation Options</Data>
+              <Qualifier name="AlgorithmType">Linear Multivariate (Qhull)</Qualifier>
+              <Qualifier name="Normalized">True</Qualifier>
+              <Qualifier name="Cached">True</Qualifier>
+              <Qualifier name="ExtrapolationType">Projection to the Bounding Box</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa9" format="float">
+              <Data>221800000000,220300000000,217400000000,214100000000,211400000000,208100000000,203600000000,197800000000,190700000000,182300000000,172600000000,161600000000,149300000000,135800000000,127700000000,122400000000,117100000000,111800000000,106600000000,101300000000</Data>
+              <Qualifier name="Variable Type">Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa10" format="float">
+              <Data>0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3</Data>
+              <Qualifier name="Variable Type">Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa11" format="float">
+              <Data>184833333333.333,183583333333.333,181166666666.667,178416666666.667,176166666666.667,173416666666.667,169666666666.667,164833333333.333,158916666666.667,151916666666.667,143833333333.333,134666666666.667,124416666666.667,113166666666.667,106416666666.667,102000000000,97583333333.3333,93166666666.6667,88833333333.3333,84416666666.6667</Data>
+              <Qualifier name="Variable Type">Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa12" format="float">
+              <Data>85307692307.6923,84730769230.7692,83615384615.3846,82346153846.1538,81307692307.6923,80038461538.4615,78307692307.6923,76076923076.9231,73346153846.1538,70115384615.3846,66384615384.6154,62153846153.8462,57423076923.0769,52230769230.7692,49115384615.3846,47076923076.9231,45038461538.4615,43000000000,41000000000,38961538461.5385</Data>
+              <Qualifier name="Variable Type">Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa8" format="float">
+              <Data>-260.2,-182.3,-104.4,-26.47,51.43,129.3,207.2,285.1,363,440.9,518.8,596.7,674.6,752.5,830.4,908.3,986.2,1064,1142,1220</Data>
+              <Qualifier name="Variable Type">Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent</Qualifier>
+              <Qualifier name="Field Variable">Temperature</Qualifier>
+              <Qualifier name="Default Data">23</Qualifier>
+              <Qualifier name="Field Units">C</Qualifier>
+              <Qualifier name="Upper Limit">1220</Qualifier>
+              <Qualifier name="Lower Limit">-270.1</Qualifier>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr5">
+            <Data format="string">-</Data>
+            <Qualifier name="Definition">Bilinear</Qualifier>
+            <Qualifier name="Table">Total</Qualifier>
+            <Qualifier name="Active Table">Total</Qualifier>
+            <ParameterValue parameter="pa18" format="float">
+              <Data>383400000</Data>
+              <Qualifier name="Variable Type">Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa19" format="float">
+              <Data>1480000000</Data>
+              <Qualifier name="Variable Type">Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa8" format="float">
+              <Data>23</Data>
+              <Qualifier name="Variable Type">Independent</Qualifier>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr6">
+            <Data format="string">-</Data>
+            <Qualifier name="Interpolation">Semi-Log</Qualifier>
+            <Qualifier name="Field Variable Compatible">Mean Stress</Qualifier>
+            <ParameterValue parameter="pa15" format="float">
+              <Data>430500000,401100000,374300000,349600000,326600000,305300000,285300000,266700000,249300000,233100000,217900000,242400000,232700000,223300000,214200000,205400000,196700000,188200000,179900000,171800000,163900000,156200000,130100000,127300000,124400000,121500000,118500000,115600000,112600000,109500000,106400000,103300000,100200000</Data>
+              <Qualifier name="Variable Type">Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa16" format="float">
+              <Data>1000,3162,10000,31620,100000,316200,1000000,3162000,10000000,31620000,100000000,1000,3162,10000,31620,100000,316200,1000000,3162000,10000000,31620000,100000000,1000,3162,10000,31620,100000,316200,1000000,3162000,10000000,31620000,100000000</Data>
+              <Qualifier name="Variable Type">Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa17" format="float">
+              <Data>-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,0,0,0,0,0,0,0,0,0,0,0,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5</Data>
+              <Qualifier name="Variable Type">Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent</Qualifier>
+              <Qualifier name="Field Variable">R-Ratio</Qualifier>
+              <Qualifier name="Default Data">-1</Qualifier>
+              <Qualifier name="Upper Limit">0.5</Qualifier>
+              <Qualifier name="Lower Limit">-1</Qualifier>
+              <Qualifier name="Field Units">
+              </Qualifier>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr7">
+            <Data format="string">-</Data>
+            <ParameterValue parameter="pa20" format="float">
+              <Data>383400000</Data>
+              <Qualifier name="Variable Type">Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa8" format="float">
+              <Data>23</Data>
+              <Qualifier name="Variable Type">Independent</Qualifier>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr8">
+            <Data format="string">-</Data>
+            <ParameterValue parameter="pa21" format="float">
+              <Data>565300000</Data>
+              <Qualifier name="Variable Type">Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa8" format="float">
+              <Data>23</Data>
+              <Qualifier name="Variable Type">Independent</Qualifier>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr9">
+            <Data format="string">-</Data>
+            <Qualifier name="Definition">Secant</Qualifier>
+            <Qualifier name="Behavior">Isotropic</Qualifier>
+            <Qualifier name="Field Variable Compatible">Temperature</Qualifier>
+            <ParameterValue parameter="pa6" format="string">
+              <Data>Interpolation Options</Data>
+              <Qualifier name="AlgorithmType">Linear Multivariate (Qhull)</Qualifier>
+              <Qualifier name="Normalized">True</Qualifier>
+              <Qualifier name="Cached">True</Qualifier>
+              <Qualifier name="ExtrapolationType">Projection to the Bounding Box</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa22" format="float">
+              <Data>6.847e-06,9.138e-06,1.034e-05,1.107e-05,1.166e-05,1.225e-05,1.285e-05,1.34e-05,1.385e-05,1.422e-05,1.453e-05,1.478e-05,1.482e-05,1.486e-05,1.488e-05,1.433e-05,1.338e-05,1.243e-05,1.148e-05,1.082e-05,1.104e-05,1.127e-05,1.149e-05,1.172e-05</Data>
+              <Qualifier name="Variable Type">Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa8" format="float">
+              <Data>-270.1,-188.7,-107.3,-25.86,55.56,137,218.4,299.9,381.3,462.7,544.1,638,657.3,676.6,696,715.3,734.6,753.9,773.2,792.6,811.9,831.2,850.5,869.9</Data>
+              <Qualifier name="Variable Type">Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent</Qualifier>
+              <Qualifier name="Field Variable">Temperature</Qualifier>
+              <Qualifier name="Default Data">23</Qualifier>
+              <Qualifier name="Field Units">C</Qualifier>
+              <Qualifier name="Upper Limit">1220</Qualifier>
+              <Qualifier name="Lower Limit">-270.1</Qualifier>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr10">
+            <Data format="string">-</Data>
+            <Qualifier name="Definition">Secant</Qualifier>
+            <Qualifier name="Behavior">Isotropic</Qualifier>
+            <ParameterValue parameter="pa23" format="float">
+              <Data>20</Data>
+              <Qualifier name="Variable Type">Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa3" format="string">
+              <Data>Coefficient of Thermal Expansion</Data>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr11">
+            <Data format="string">-</Data>
+            <Qualifier name="Behavior">Isotropic</Qualifier>
+            <Qualifier name="Field Variable Compatible">Temperature</Qualifier>
+            <ParameterValue parameter="pa6" format="string">
+              <Data>Interpolation Options</Data>
+              <Qualifier name="AlgorithmType">Linear Multivariate (Qhull)</Qualifier>
+              <Qualifier name="Normalized">True</Qualifier>
+              <Qualifier name="Cached">True</Qualifier>
+              <Qualifier name="ExtrapolationType">Projection to the Bounding Box</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa24" format="float">
+              <Data>46.79,47.91,49.39,50.64,51.29,51.2,50.46,49.57,48.61,47.58,46.5,45.38,44.25,43.13,42.04</Data>
+              <Qualifier name="Variable Type">Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa8" format="float">
+              <Data>19.85,54.14,88.42,122.7,157,191.3,225.6,259.9,294.1,328.4,362.7,397,431.3,465.6,499.9</Data>
+              <Qualifier name="Variable Type">Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent</Qualifier>
+              <Qualifier name="Field Variable">Temperature</Qualifier>
+              <Qualifier name="Default Data">23</Qualifier>
+              <Qualifier name="Field Units">C</Qualifier>
+              <Qualifier name="Upper Limit">1220</Qualifier>
+              <Qualifier name="Lower Limit">-270.1</Qualifier>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr12">
+            <Data format="string">-</Data>
+            <Qualifier name="Definition">Constant Pressure</Qualifier>
+            <Qualifier name="Field Variable Compatible">Temperature</Qualifier>
+            <Qualifier name="Symbol">Cᵨ</Qualifier>
+            <ParameterValue parameter="pa6" format="string">
+              <Data>Interpolation Options</Data>
+              <Qualifier name="AlgorithmType">Linear Multivariate (Qhull)</Qualifier>
+              <Qualifier name="Normalized">True</Qualifier>
+              <Qualifier name="Cached">True</Qualifier>
+              <Qualifier name="ExtrapolationType">Projection to the Bounding Box</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa25" format="float">
+              <Data>469.9</Data>
+              <Qualifier name="Variable Type">Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa8" format="float">
+              <Data>23</Data>
+              <Qualifier name="Variable Type">Independent</Qualifier>
+              <Qualifier name="Field Variable">Temperature</Qualifier>
+              <Qualifier name="Default Data">23</Qualifier>
+              <Qualifier name="Field Units">C</Qualifier>
+              <Qualifier name="Upper Limit">1220</Qualifier>
+              <Qualifier name="Lower Limit">-270.1</Qualifier>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr13">
+            <Data format="string">-</Data>
+            <Qualifier name="Behavior">Isotropic</Qualifier>
+            <ParameterValue parameter="pa26" format="float">
+              <Data>2.232e-07</Data>
+              <Qualifier name="Variable Type">Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa8" format="float">
+              <Data>23</Data>
+              <Qualifier name="Variable Type">Independent</Qualifier>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr14">
+            <Data format="string">-</Data>
+            <Qualifier name="MaterialElectromagneticProperties">False</Qualifier>
+            <Qualifier name="Display">False</Qualifier>
+          </PropertyData>
+          <PropertyData property="pr15">
+            <Data format="string">-</Data>
+            <Qualifier name="guid">c2901432-b403-4532-b13e-52b256ceddb5</Qualifier>
+            <Qualifier name="Display">False</Qualifier>
+          </PropertyData>
+          <PropertyData property="pr16">
+            <Data format="string">-</Data>
+            <Qualifier name="Data version">1</Qualifier>
+            <Qualifier name="Data link version">1</Qualifier>
+            <Qualifier name="Database key">Main</Qualifier>
+            <Qualifier name="History guid">c2901432-b403-4532-b13e-52b256ceddb5</Qualifier>
+            <Qualifier name="Version guid">c2901432-b403-4532-b13e-52b256ceddb5</Qualifier>
+            <Qualifier name="Model guid">4E957B12-2E45-44E6-9185-4C722C2A9A78</Qualifier>
+            <Qualifier name="Model version">0</Qualifier>
+            <Qualifier name="Granta data">True</Qualifier>
+            <Qualifier name="Granta Material Data for Simulation">True</Qualifier>
+            <Qualifier name="Display">False</Qualifier>
+          </PropertyData>
+          <PropertyData property="pr17">
+            <Data format="string">-</Data>
+            <Qualifier name="Stateless Name">Structural steel</Qualifier>
+            <Qualifier name="State">Solid</Qualifier>
+            <Qualifier name="Is Default State">true</Qualifier>
+            <Qualifier name="Display">False</Qualifier>
+          </PropertyData>
+        </BulkDetails>
+      </Material>
+      <Material>
+        <Glossary>
+          <Term>
+            <Name>Low alloy steel, 4140, hardened &amp; temper at 650°C</Name>
+            <Synonym>1.3563</Synonym>
+            <Synonym>1.7225 to DIN 1652</Synonym>
+            <Synonym>2244 to SS 142244</Synonym>
+            <Synonym>38KHM</Synonym>
+            <Synonym>40Cr4Mo2 to IS 13352</Synonym>
+            <Synonym>40CrMo4 to UNE 36012</Synonym>
+            <Synonym>40CrMo4 to UNI 5332</Synonym>
+            <Synonym>4140 FLAME DIE</Synonym>
+            <Synonym>4140 to AS 1444</Synonym>
+            <Synonym>4140 to ASTM A29/A29M</Synonym>
+            <Synonym>4140 to ASTM A331-95</Synonym>
+            <Synonym>4140 to ASTM A513</Synonym>
+            <Synonym>4140 to ASTM A519</Synonym>
+            <Synonym>4140 to ASTM A829/A829M</Synonym>
+            <Synonym>4140 to COPANT 334</Synonym>
+            <Synonym>4140 to COPANT 514</Synonym>
+            <Synonym>4140 to DoD-F-24669/1</Synonym>
+            <Synonym>4140 to FED QQ-S-626C</Synonym>
+            <Synonym>4140 to NMX-B-203-SCFI</Synonym>
+            <Synonym>4140 to NMX-B-300</Synonym>
+            <Synonym>4140 to SAE J404</Synonym>
+            <Synonym>4140 to SAE J770</Synonym>
+            <Synonym>4140H to AS 1444</Synonym>
+            <Synonym>4140H to NMX-B-268</Synonym>
+            <Synonym>4140H to NMX-B-300</Synonym>
+            <Synonym>4142 to ASTM A29/A29M</Synonym>
+            <Synonym>4142 to ASTM A331-95</Synonym>
+            <Synonym>4142 to ASTM A519</Synonym>
+            <Synonym>4142 to ASTM A829/A829M</Synonym>
+            <Synonym>4142 to COPANT 514</Synonym>
+            <Synonym>4142 to NMX-B-300</Synonym>
+            <Synonym>4142 to SAE J404</Synonym>
+            <Synonym>4142H to NMX-B-268</Synonym>
+            <Synonym>4142H to NMX-B-300</Synonym>
+            <Synonym>4145 to SAE J404</Synonym>
+            <Synonym>41CrMo4 to UNI 8551</Synonym>
+            <Synonym>42CD4 to AFNOR NF A35-552</Synonym>
+            <Synonym>42CD4 to AFNOR NF A35-553</Synonym>
+            <Synonym>42CD4 to AFNOR NF A35-556</Synonym>
+            <Synonym>42CD4 to AFNOR NF A35-557</Synonym>
+            <Synonym>42CDTS to AFNOR NF A35-552</Synonym>
+            <Synonym>42CDTS to AFNOR NF A35-553</Synonym>
+            <Synonym>42CDTS to AFNOR NF A35-556</Synonym>
+            <Synonym>42CDTS to AFNOR NF A35-557</Synonym>
+            <Synonym>42Cr4Mo2 to IS 1570/4</Synonym>
+            <Synonym>42CrMo4 to BS EN 10083-1</Synonym>
+            <Synonym>42CrMo4 to BS EN 10132-3</Synonym>
+            <Synonym>42CrMo4 to BS EN 10250-3</Synonym>
+            <Synonym>42CrMo4 to BS EN 10269</Synonym>
+            <Synonym>42CrMo4 to BS EN 10297-1</Synonym>
+            <Synonym>42CrMo4 to DIN 1652</Synonym>
+            <Synonym>42CrMo4 to DIN EN 10083</Synonym>
+            <Synonym>42CrMo4 to ISO 683-1</Synonym>
+            <Synonym>42CrMo4 to ISO 683-18</Synonym>
+            <Synonym>42CrMo4 to UNI 6403</Synonym>
+            <Synonym>42CrMo4 to UNI 7845</Synonym>
+            <Synonym>42CrMo4 to UNI 7874</Synonym>
+            <Synonym>42CrMo4E to ISO 4954</Synonym>
+            <Synonym>42CrMoS4 to ISO 683-1</Synonym>
+            <Synonym>42CrMoS4 to ISO 683-18</Synonym>
+            <Synonym>42MoCr11 to STAS 791</Synonym>
+            <Synonym>42MoCr11S to STAS 791</Synonym>
+            <Synonym>42MoCr11X to STAS 791</Synonym>
+            <Synonym>42MoCr11XS to STAS 791</Synonym>
+            <Synonym>43Cr4Mo2 to IS 14331</Synonym>
+            <Synonym>5/2 to BS 3111/1</Synonym>
+            <Synonym>708M40 to BS 970/3</Synonym>
+            <Synonym>709M40 to BS 970/3</Synonym>
+            <Synonym>7M to ASTM A194/A194M</Synonym>
+            <Synonym>A-1250</Synonym>
+            <Synonym>A-1252</Synonym>
+            <Synonym>Amerhead 4140</Synonym>
+            <Synonym>Aristoloy 4140</Synonym>
+            <Synonym>Ascometal 42Cd4</Synonym>
+            <Synonym>B22 to ASTM A540/A540M</Synonym>
+            <Synonym>B43 to ASTM A866</Synonym>
+            <Synonym>B7 to ASTM A193/A193M</Synonym>
+            <Synonym>B7M to ASTM A193/A193M</Synonym>
+            <Synonym>C.4732</Synonym>
+            <Synonym>C.4782</Synonym>
+            <Synonym>Class 3 to MIL-S-19434B</Synonym>
+            <Synonym>CMo4 to MSZ 61</Synonym>
+            <Synonym>CMo4E to MSZ 61</Synonym>
+            <Synonym>CMo4Z to MSZ 6251</Synonym>
+            <Synonym>Co.42Cr1.1Mo0.20 to SFS 460</Synonym>
+            <Synonym>CrMoIV to NS</Synonym>
+            <Synonym>E.T.D. 150</Synonym>
+            <Synonym>E.T.D. 180</Synonym>
+            <Synonym>F.1252 to UNE 36012</Synonym>
+            <Synonym>Fagersta C 345</Synonym>
+            <Synonym>G40CrMo4 to UNI 3160</Synonym>
+            <Synonym>G41400 to ASTM A1031</Synonym>
+            <Synonym>G41400 to ASTM A506</Synonym>
+            <Synonym>G41400 to MIL-S-46059</Synonym>
+            <Synonym>G41420 to ASTM A1031</Synonym>
+            <Synonym>Gateway 4140 Ph</Synonym>
+            <Synonym>Grade 12 to ASTM A646-95</Synonym>
+            <Synonym>Grade 4 to ASTM A983/A983M</Synonym>
+            <Synonym>Grade 5 to ASTM A983/A983M</Synonym>
+            <Synonym>Grade 6 to ASTM A983/A983M</Synonym>
+            <Synonym>Grade 7 to ASTM A194/A194M</Synonym>
+            <Synonym>Grade J Class 110 to ASTM A372/A372M</Synonym>
+            <Synonym>Grade J Class 55 to ASTM A372/A372M</Synonym>
+            <Synonym>Grade J Class 65 to ASTM A372/A372M</Synonym>
+            <Synonym>Grade J Class 70 to ASTM A372/A372M</Synonym>
+            <Synonym>H41400 to SAE J775</Synonym>
+            <Synonym>IC-4140</Synonym>
+            <Synonym>Incut 4140</Synonym>
+            <Synonym>IRAM 4140 to IAS</Synonym>
+            <Synonym>Krupp 42 Crmos 4</Synonym>
+            <Synonym>L7 to ASTM A320/A320M</Synonym>
+            <Synonym>L70 to ASTM A320/A320M</Synonym>
+            <Synonym>L7M to ASTM A320/A320M</Synonym>
+            <Synonym>Lasalle 4140</Synonym>
+            <Synonym>ML42CrMo</Synonym>
+            <Synonym>NV7 to SAE J775</Synonym>
+            <Synonym>Ovako 327</Synonym>
+            <Synonym>Pompey 4142</Synonym>
+            <Synonym>Pompey Kd 39</Synonym>
+            <Synonym>Rycrome</Synonym>
+            <Synonym>Saarstahl 42 Crmo 4</Synonym>
+            <Synonym>SC4140</Synonym>
+            <Synonym>SCM 4 to JIS G4105</Synonym>
+            <Synonym>SCM 440 H to KS D 3754</Synonym>
+            <Synonym>SCM440HRCH</Synonym>
+            <Synonym>SCM440RCH</Synonym>
+            <Synonym>SCM4H to JIS G4052</Synonym>
+            <Synonym>SNB22-1 to JIS G4108</Synonym>
+            <Synonym>SNB22-2</Synonym>
+            <Synonym>SNB22-2 to JIS G4108</Synonym>
+            <Synonym>SNB22-3</Synonym>
+            <Synonym>SNB22-3 to JIS G4108</Synonym>
+            <Synonym>SNB22-4</Synonym>
+            <Synonym>SNB22-4 to JIS G4108</Synonym>
+            <Synonym>SNB22-5</Synonym>
+            <Synonym>SNB22-5 to JIS G4108</Synonym>
+            <Synonym>SNB7 Class 2 to JIS G4107</Synonym>
+            <Synonym>Strain Tempered 4140</Synonym>
+            <Synonym>Telloy 4140</Synonym>
+            <Synonym>Timken 4140 Bolting</Synonym>
+            <Synonym>Tks 42Crmo4</Synonym>
+            <Synonym>Type 3 to ISO 683-2</Synonym>
+            <Synonym>Type 3a to ISO 683-4</Synonym>
+            <Synonym>Type 3b to ISO 683-4</Synonym>
+            <Synonym>UNS G41400</Synonym>
+            <Synonym>UNS G41420</Synonym>
+            <Synonym>UNS H41400</Synonym>
+            <Synonym>UNS H41420</Synonym>
+            <Synonym>UNS K14044</Synonym>
+            <Synonym>UNS K14047</Synonym>
+            <Synonym>UNS K14048</Synonym>
+            <Synonym>UNS K14245</Synonym>
+            <Synonym>UNS K14248</Synonym>
+            <Synonym>Usaloy 4140</Synonym>
+            <Synonym>Usen 4140</Synonym>
+            <Synonym>Vl-40</Synonym>
+          </Term>
+        </Glossary>
+        <BulkDetails>
+          <Name>Low alloy steel, 4140, hardened &amp; temper at 650°C</Name>
+          <Description>Low alloy steel, AISI 4140, oil quenched &amp; tempered at 650°C
+&lt;br&gt;&lt;br&gt;Data compiled by &lt;exta href="https://www.ansys.com/products/materials"&gt;Ansys Granta&lt;/exta&gt;, incorporating various sources including JAHM and MagWeb.
+&lt;br&gt;ANSYS, Inc. provides no warranty for this data.</Description>
+          <Class>
+            <Name>Metals - ferrous</Name>
+          </Class>
+          <Subclass>
+            <Name>Low alloy steels</Name>
+          </Subclass>
+          <PropertyData property="pr0">
+            <Data format="string">-</Data>
+            <ParameterValue parameter="pa0" format="float">
+              <Data>204</Data>
+              <Qualifier name="Variable Type">Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa1" format="float">
+              <Data>204</Data>
+              <Qualifier name="Variable Type">Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa2" format="float">
+              <Data>204</Data>
+              <Qualifier name="Variable Type">Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa3" format="string">
+              <Data>Appearance</Data>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr1">
+            <Data format="string">-</Data>
+            <ParameterValue parameter="pa4" format="float">
+              <Data>1</Data>
+              <Qualifier name="Variable Type">Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa3" format="string">
+              <Data>Appearance</Data>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr2">
+            <Data format="string">-</Data>
+            <ParameterValue parameter="pa5" format="float">
+              <Data>1</Data>
+              <Qualifier name="Variable Type">Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa3" format="string">
+              <Data>Appearance</Data>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr3">
+            <Data format="string">-</Data>
+            <Qualifier name="Field Variable Compatible">Temperature</Qualifier>
+            <ParameterValue parameter="pa6" format="string">
+              <Data>Interpolation Options</Data>
+              <Qualifier name="AlgorithmType">Linear Multivariate (Qhull)</Qualifier>
+              <Qualifier name="Normalized">True</Qualifier>
+              <Qualifier name="Cached">True</Qualifier>
+              <Qualifier name="ExtrapolationType">Projection to the Bounding Box</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa7" format="float">
+              <Data>7850</Data>
+              <Qualifier name="Variable Type">Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa8" format="float">
+              <Data>23</Data>
+              <Qualifier name="Variable Type">Independent</Qualifier>
+              <Qualifier name="Field Variable">Temperature</Qualifier>
+              <Qualifier name="Default Data">23</Qualifier>
+              <Qualifier name="Field Units">C</Qualifier>
+              <Qualifier name="Upper Limit">1220</Qualifier>
+              <Qualifier name="Lower Limit">-270.1</Qualifier>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr4">
+            <Data format="string">-</Data>
+            <Qualifier name="Behavior">Isotropic</Qualifier>
+            <Qualifier name="Derive from">Young's Modulus and Poisson's Ratio</Qualifier>
+            <Qualifier name="Field Variable Compatible">Temperature</Qualifier>
+            <ParameterValue parameter="pa6" format="string">
+              <Data>Interpolation Options</Data>
+              <Qualifier name="AlgorithmType">Linear Multivariate (Qhull)</Qualifier>
+              <Qualifier name="Normalized">True</Qualifier>
+              <Qualifier name="Cached">True</Qualifier>
+              <Qualifier name="ExtrapolationType">Projection to the Bounding Box</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa9" format="float">
+              <Data>221800000000,219400000000,215100000000,211200000000,206400000000,199200000000,189600000000,177600000000,163300000000,146600000000,129900000000,122800000000,115600000000,108500000000,101300000000</Data>
+              <Qualifier name="Variable Type">Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa10" format="float">
+              <Data>0.29,0.29,0.29,0.29,0.29,0.29,0.29,0.29,0.29,0.29,0.29,0.29,0.29,0.29,0.29</Data>
+              <Qualifier name="Variable Type">Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa11" format="float">
+              <Data>176031746031.746,174126984126.984,170714285714.286,167619047619.048,163809523809.524,158095238095.238,150476190476.19,140952380952.381,129603174603.175,116349206349.206,103095238095.238,97460317460.3174,91746031746.0317,86111111111.1111,80396825396.8254</Data>
+              <Qualifier name="Variable Type">Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa12" format="float">
+              <Data>85968992248.062,85038759689.9225,83372093023.2558,81860465116.2791,80000000000,77209302325.5814,73488372093.0233,68837209302.3256,63294573643.4109,56821705426.3566,50348837209.3023,47596899224.8062,44806201550.3876,42054263565.8915,39263565891.4729</Data>
+              <Qualifier name="Variable Type">Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa8" format="float">
+              <Data>-260.2,-154.4,-48.72,56.99,162.7,268.4,374.1,479.9,585.6,691.3,797,902.7,1008,1114,1220</Data>
+              <Qualifier name="Variable Type">Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent</Qualifier>
+              <Qualifier name="Field Variable">Temperature</Qualifier>
+              <Qualifier name="Default Data">23</Qualifier>
+              <Qualifier name="Field Units">C</Qualifier>
+              <Qualifier name="Upper Limit">1220</Qualifier>
+              <Qualifier name="Lower Limit">-270.1</Qualifier>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr5">
+            <Data format="string">-</Data>
+            <Qualifier name="Definition">Bilinear</Qualifier>
+            <Qualifier name="Table">Total</Qualifier>
+            <Qualifier name="Active Table">Total</Qualifier>
+            <ParameterValue parameter="pa18" format="float">
+              <Data>652200000</Data>
+              <Qualifier name="Variable Type">Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa19" format="float">
+              <Data>1190000000</Data>
+              <Qualifier name="Variable Type">Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa8" format="float">
+              <Data>23</Data>
+              <Qualifier name="Variable Type">Independent</Qualifier>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr6">
+            <Data format="string">-</Data>
+            <Qualifier name="Interpolation">Semi-Log</Qualifier>
+            <Qualifier name="Field Variable Compatible">Mean Stress</Qualifier>
+            <ParameterValue parameter="pa15" format="float">
+              <Data>601300000,562000000,525800000,492200000,460900000,431700000,404300000,378700000,354800000,332300000,311300000,333900000,321400000,309200000,297200000,285500000,274000000,262700000,251600000,240800000,230200000,219900000,177100000,173500000,169900000,166200000,162400000,158600000,154800000,150900000,146900000,142900000,138800000</Data>
+              <Qualifier name="Variable Type">Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa16" format="float">
+              <Data>1000,3162,10000,31620,100000,316200,1000000,3162000,10000000,31620000,100000000,1000,3162,10000,31620,100000,316200,1000000,3162000,10000000,31620000,100000000,1000,3162,10000,31620,100000,316200,1000000,3162000,10000000,31620000,100000000</Data>
+              <Qualifier name="Variable Type">Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa17" format="float">
+              <Data>-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,0,0,0,0,0,0,0,0,0,0,0,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5</Data>
+              <Qualifier name="Variable Type">Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent</Qualifier>
+              <Qualifier name="Field Variable">R-Ratio</Qualifier>
+              <Qualifier name="Default Data">-1</Qualifier>
+              <Qualifier name="Upper Limit">0.5</Qualifier>
+              <Qualifier name="Lower Limit">-1</Qualifier>
+              <Qualifier name="Field Units">
+              </Qualifier>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr7">
+            <Data format="string">-</Data>
+            <ParameterValue parameter="pa20" format="float">
+              <Data>652200000</Data>
+              <Qualifier name="Variable Type">Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa8" format="float">
+              <Data>23</Data>
+              <Qualifier name="Variable Type">Independent</Qualifier>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr8">
+            <Data format="string">-</Data>
+            <ParameterValue parameter="pa21" format="float">
+              <Data>755800000</Data>
+              <Qualifier name="Variable Type">Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa8" format="float">
+              <Data>23</Data>
+              <Qualifier name="Variable Type">Independent</Qualifier>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr9">
+            <Data format="string">-</Data>
+            <Qualifier name="Definition">Secant</Qualifier>
+            <Qualifier name="Behavior">Isotropic</Qualifier>
+            <Qualifier name="Field Variable Compatible">Temperature</Qualifier>
+            <ParameterValue parameter="pa6" format="string">
+              <Data>Interpolation Options</Data>
+              <Qualifier name="AlgorithmType">Linear Multivariate (Qhull)</Qualifier>
+              <Qualifier name="Normalized">True</Qualifier>
+              <Qualifier name="Cached">True</Qualifier>
+              <Qualifier name="ExtrapolationType">Projection to the Bounding Box</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa22" format="float">
+              <Data>6.848e-06,7.601e-06,8.298e-06,8.942e-06,9.535e-06,1.008e-05,1.058e-05,1.103e-05,1.145e-05,1.182e-05,1.216e-05,1.246e-05,1.274e-05,1.298e-05,1.32e-05,1.339e-05,1.356e-05,1.372e-05,1.385e-05,1.398e-05,1.409e-05,1.419e-05,1.428e-05,1.437e-05,1.446e-05,1.454e-05,1.463e-05,1.473e-05,1.483e-05,1.478e-05,1.257e-05,1.191e-05,1.18e-05,1.21e-05,1.279e-05</Data>
+              <Qualifier name="Variable Type">Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa8" format="float">
+              <Data>-270.1,-236.6,-203.1,-169.6,-136,-102.5,-68.97,-35.44,-1.915,31.61,65.14,98.67,132.2,165.7,199.3,232.8,266.3,299.9,333.4,366.9,400.4,434,467.5,501,534.6,568.1,601.6,635.1,668.7,702.2,735.7,769.3,802.8,836.3,869.9</Data>
+              <Qualifier name="Variable Type">Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent</Qualifier>
+              <Qualifier name="Field Variable">Temperature</Qualifier>
+              <Qualifier name="Default Data">23</Qualifier>
+              <Qualifier name="Field Units">C</Qualifier>
+              <Qualifier name="Upper Limit">1220</Qualifier>
+              <Qualifier name="Lower Limit">-270.1</Qualifier>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr10">
+            <Data format="string">-</Data>
+            <Qualifier name="Definition">Secant</Qualifier>
+            <Qualifier name="Behavior">Isotropic</Qualifier>
+            <ParameterValue parameter="pa23" format="float">
+              <Data>20</Data>
+              <Qualifier name="Variable Type">Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa3" format="string">
+              <Data>Coefficient of Thermal Expansion</Data>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr11">
+            <Data format="string">-</Data>
+            <Qualifier name="Behavior">Isotropic</Qualifier>
+            <Qualifier name="Field Variable Compatible">Temperature</Qualifier>
+            <ParameterValue parameter="pa6" format="string">
+              <Data>Interpolation Options</Data>
+              <Qualifier name="AlgorithmType">Linear Multivariate (Qhull)</Qualifier>
+              <Qualifier name="Normalized">True</Qualifier>
+              <Qualifier name="Cached">True</Qualifier>
+              <Qualifier name="ExtrapolationType">Projection to the Bounding Box</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa24" format="float">
+              <Data>43.34,43.21,42.65,41.74,40.55,39.16,37.65,36.08,34.53,33.08</Data>
+              <Qualifier name="Variable Type">Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa8" format="float">
+              <Data>19.85,84.29,148.7,213.2,277.6,342.1,406.5,471,535.4,599.9</Data>
+              <Qualifier name="Variable Type">Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent</Qualifier>
+              <Qualifier name="Field Variable">Temperature</Qualifier>
+              <Qualifier name="Default Data">23</Qualifier>
+              <Qualifier name="Field Units">C</Qualifier>
+              <Qualifier name="Upper Limit">1220</Qualifier>
+              <Qualifier name="Lower Limit">-270.1</Qualifier>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr12">
+            <Data format="string">-</Data>
+            <Qualifier name="Definition">Constant Pressure</Qualifier>
+            <Qualifier name="Field Variable Compatible">Temperature</Qualifier>
+            <Qualifier name="Symbol">Cᵨ</Qualifier>
+            <ParameterValue parameter="pa6" format="string">
+              <Data>Interpolation Options</Data>
+              <Qualifier name="AlgorithmType">Linear Multivariate (Qhull)</Qualifier>
+              <Qualifier name="Normalized">True</Qualifier>
+              <Qualifier name="Cached">True</Qualifier>
+              <Qualifier name="ExtrapolationType">Projection to the Bounding Box</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa25" format="float">
+              <Data>434.6,450,465.1,479.8,494.1,508,521.6,534.7,547.6,560</Data>
+              <Qualifier name="Variable Type">Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa8" format="float">
+              <Data>19.85,80.96,142.1,203.2,264.3,325.4,386.5,447.6,508.7,569.9</Data>
+              <Qualifier name="Variable Type">Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent</Qualifier>
+              <Qualifier name="Field Variable">Temperature</Qualifier>
+              <Qualifier name="Default Data">23</Qualifier>
+              <Qualifier name="Field Units">C</Qualifier>
+              <Qualifier name="Upper Limit">1220</Qualifier>
+              <Qualifier name="Lower Limit">-270.1</Qualifier>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr13">
+            <Data format="string">-</Data>
+            <Qualifier name="Behavior">Isotropic</Qualifier>
+            <ParameterValue parameter="pa26" format="float">
+              <Data>2.236e-07</Data>
+              <Qualifier name="Variable Type">Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa8" format="float">
+              <Data>23</Data>
+              <Qualifier name="Variable Type">Independent</Qualifier>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr14">
+            <Data format="string">-</Data>
+            <Qualifier name="MaterialElectromagneticProperties">False</Qualifier>
+            <Qualifier name="Display">False</Qualifier>
+          </PropertyData>
+          <PropertyData property="pr15">
+            <Data format="string">-</Data>
+            <Qualifier name="guid">97d31b1f-d2f4-4a49-a94f-6f9e053f0428</Qualifier>
+            <Qualifier name="Display">False</Qualifier>
+          </PropertyData>
+          <PropertyData property="pr16">
+            <Data format="string">-</Data>
+            <Qualifier name="Data version">1</Qualifier>
+            <Qualifier name="Data link version">1</Qualifier>
+            <Qualifier name="Database key">Main</Qualifier>
+            <Qualifier name="History guid">97d31b1f-d2f4-4a49-a94f-6f9e053f0428</Qualifier>
+            <Qualifier name="Version guid">97d31b1f-d2f4-4a49-a94f-6f9e053f0428</Qualifier>
+            <Qualifier name="Model guid">4E957B12-2E45-44E6-9185-4C722C2A9A78</Qualifier>
+            <Qualifier name="Model version">0</Qualifier>
+            <Qualifier name="Granta data">True</Qualifier>
+            <Qualifier name="Granta Material Data for Simulation">True</Qualifier>
+            <Qualifier name="Display">False</Qualifier>
+          </PropertyData>
+          <PropertyData property="pr17">
+            <Data format="string">-</Data>
+            <Qualifier name="Stateless Name">Low alloy steel</Qualifier>
+            <Qualifier name="State">Solid</Qualifier>
+            <Qualifier name="Is Default State">true</Qualifier>
+            <Qualifier name="Display">False</Qualifier>
+          </PropertyData>
+        </BulkDetails>
+      </Material>
+      <Material>
+        <Glossary>
+          <Term>
+            <Name>Carbon steel, 1040, hardened &amp; tempered</Name>
+            <Synonym>1038</Synonym>
+            <Synonym>1039</Synonym>
+            <Synonym>1040</Synonym>
+            <Synonym>1042</Synonym>
+            <Synonym>1043</Synonym>
+            <Synonym>1544</Synonym>
+            <Synonym>11140</Synonym>
+            <Synonym>11550</Synonym>
+            <Synonym>12041</Synonym>
+            <Synonym>080M36 to BS 970/1</Synonym>
+            <Synonym>080M40 to BS 970/1</Synonym>
+            <Synonym>1038 to ASTM A29/A29M</Synonym>
+            <Synonym>1038 to ASTM A568/A568M</Synonym>
+            <Synonym>1038 to COPANT 331</Synonym>
+            <Synonym>1038 to COPANT 333</Synonym>
+            <Synonym>1038 to NMX-B-301</Synonym>
+            <Synonym>1038 to SAE J403</Synonym>
+            <Synonym>1039 to ASTM A29/A29M</Synonym>
+            <Synonym>1039 to ASTM A568/A568M</Synonym>
+            <Synonym>1039 to COPANT 333</Synonym>
+            <Synonym>1039 to NMX-B-301</Synonym>
+            <Synonym>1039 to SAE J403</Synonym>
+            <Synonym>1040 to ASTM A29/A29M</Synonym>
+            <Synonym>1040 to ASTM A513</Synonym>
+            <Synonym>1040 to ASTM A519</Synonym>
+            <Synonym>1040 to ASTM A568/A568M</Synonym>
+            <Synonym>1040 to COPANT 330</Synonym>
+            <Synonym>1040 to COPANT 331</Synonym>
+            <Synonym>1040 to COPANT 333</Synonym>
+            <Synonym>1040 to DoD-F-24669/1</Synonym>
+            <Synonym>1040 to FED QQ-S-635B</Synonym>
+            <Synonym>1040 to NMX-B-203-SCFI</Synonym>
+            <Synonym>1040 to NMX-B-301</Synonym>
+            <Synonym>1040 to SAE J403</Synonym>
+            <Synonym>1042 to ASTM A29/A29M</Synonym>
+            <Synonym>1042 to ASTM A568/A568M</Synonym>
+            <Synonym>1042 to NMX-B-301</Synonym>
+            <Synonym>1042 to SAE J403</Synonym>
+            <Synonym>1043 to ASTM A29/A29M</Synonym>
+            <Synonym>1043 to ASTM A568/A568M</Synonym>
+            <Synonym>1043 to NMX-B-301</Synonym>
+            <Synonym>1043 to SAE J403</Synonym>
+            <Synonym>170H41 to BS 970/1</Synonym>
+            <Synonym>40C8 to IS 1570/2/1</Synonym>
+            <Synonym>45C8 to IS 1570/2/1</Synonym>
+            <Synonym>ALLENOY 1038</Synonym>
+            <Synonym>Ascometal Xc38H1-H2</Synonym>
+            <Synonym>B/43</Synonym>
+            <Synonym>Bofors N91</Synonym>
+            <Synonym>Bohler V943</Synonym>
+            <Synonym>C1042 to FED QQ-S-635B</Synonym>
+            <Synonym>C4 to MIL-S-16788A</Synonym>
+            <Synonym>C40 to IS 1570/2/1</Synonym>
+            <Synonym>C45 to IS 1570/2/1</Synonym>
+            <Synonym>CS1040 to MIL-S-11310E</Synonym>
+            <Synonym>D40</Synonym>
+            <Synonym>D40A</Synonym>
+            <Synonym>Dodge D-4</Synonym>
+            <Synonym>Donegal D-3</Synonym>
+            <Synonym>Dynamic C-1-4</Synonym>
+            <Synonym>Dynamic C-1-5</Synonym>
+            <Synonym>Fe60-3</Synonym>
+            <Synonym>Fortuna W3</Synonym>
+            <Synonym>G10380 to ASTM A510/A510M</Synonym>
+            <Synonym>G10380 to ASTM A576-90b</Synonym>
+            <Synonym>G10390 to ASTM A510/A510M</Synonym>
+            <Synonym>G10390 to ASTM A576-90b</Synonym>
+            <Synonym>G10400 to ASTM A510/A510M</Synonym>
+            <Synonym>G10400 to ASTM A576-90b</Synonym>
+            <Synonym>G10420 to ASTM A510/A510M</Synonym>
+            <Synonym>G10420 to ASTM A576-90b</Synonym>
+            <Synonym>G10430 to ASTM A510/A510M</Synonym>
+            <Synonym>G10430 to ASTM A576-90b</Synonym>
+            <Synonym>Grede 37</Synonym>
+            <Synonym>Hecla 37</Synonym>
+            <Synonym>IS 6902 to IS 6902</Synonym>
+            <Synonym>Jessop A-5</Synonym>
+            <Synonym>Jessop Steel A-5 (S M-40)</Synonym>
+            <Synonym>Krupp 1730</Synonym>
+            <Synonym>Lasalle 1045</Synonym>
+            <Synonym>ML40</Synonym>
+            <Synonym>OLC40</Synonym>
+            <Synonym>OLC40S</Synonym>
+            <Synonym>OLC40X</Synonym>
+            <Synonym>OLC40XS</Synonym>
+            <Synonym>OT550-1</Synonym>
+            <Synonym>OT550-2</Synonym>
+            <Synonym>OT550-3</Synonym>
+            <Synonym>P40</Synonym>
+            <Synonym>R55W</Synonym>
+            <Synonym>Red Diamond 9S</Synonym>
+            <Synonym>S/39</Synonym>
+            <Synonym>Soding Wm</Synonym>
+            <Synonym>St50B</Synonym>
+            <Synonym>St60-2</Synonym>
+            <Synonym>StAc60-2</Synonym>
+            <Synonym>Swb-40M4</Synonym>
+            <Synonym>T40Mn11</Synonym>
+            <Synonym>Tulipe Extra No. 7</Synonym>
+            <Synonym>Type 1</Synonym>
+            <Synonym>UDK669.14.423/Fe60</Synonym>
+            <Synonym>Ugine B 38</Synonym>
+            <Synonym>UNS G10380</Synonym>
+            <Synonym>UNS G10380 to UNS</Synonym>
+            <Synonym>UNS G10390</Synonym>
+            <Synonym>UNS G10390 to UNS</Synonym>
+            <Synonym>UNS G10400 to UNS</Synonym>
+            <Synonym>UNS G10420</Synonym>
+            <Synonym>UNS G10420 to UNS</Synonym>
+            <Synonym>UNS G10430</Synonym>
+            <Synonym>UNS G10430 to UNS</Synonym>
+            <Synonym>V4</Synonym>
+            <Synonym>UNS G10400</Synonym>
+          </Term>
+        </Glossary>
+        <BulkDetails>
+          <Name>Carbon steel, 1040, hardened &amp; tempered</Name>
+          <Description>Carbon steel, AISI 1040, water quenched &amp; tempered at 205°C
+&lt;br&gt;&lt;br&gt;Data compiled by &lt;exta href="https://www.ansys.com/products/materials"&gt;Ansys Granta&lt;/exta&gt;, incorporating various sources including JAHM and MagWeb.
+&lt;br&gt;ANSYS, Inc. provides no warranty for this data.</Description>
+          <Class>
+            <Name>Metals - ferrous</Name>
+          </Class>
+          <Subclass>
+            <Name>Medium and high carbon steels</Name>
+          </Subclass>
+          <PropertyData property="pr0">
+            <Data format="string">-</Data>
+            <ParameterValue parameter="pa0" format="float">
+              <Data>128</Data>
+              <Qualifier name="Variable Type">Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa1" format="float">
+              <Data>128</Data>
+              <Qualifier name="Variable Type">Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa2" format="float">
+              <Data>128</Data>
+              <Qualifier name="Variable Type">Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa3" format="string">
+              <Data>Appearance</Data>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr1">
+            <Data format="string">-</Data>
+            <ParameterValue parameter="pa4" format="float">
+              <Data>1</Data>
+              <Qualifier name="Variable Type">Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa3" format="string">
+              <Data>Appearance</Data>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr2">
+            <Data format="string">-</Data>
+            <ParameterValue parameter="pa5" format="float">
+              <Data>1</Data>
+              <Qualifier name="Variable Type">Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa3" format="string">
+              <Data>Appearance</Data>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr3">
+            <Data format="string">-</Data>
+            <Qualifier name="Field Variable Compatible">Temperature</Qualifier>
+            <ParameterValue parameter="pa6" format="string">
+              <Data>Interpolation Options</Data>
+              <Qualifier name="AlgorithmType">Linear Multivariate (Qhull)</Qualifier>
+              <Qualifier name="Normalized">True</Qualifier>
+              <Qualifier name="Cached">True</Qualifier>
+              <Qualifier name="ExtrapolationType">Projection to the Bounding Box</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa7" format="float">
+              <Data>7850</Data>
+              <Qualifier name="Variable Type">Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa8" format="float">
+              <Data>23</Data>
+              <Qualifier name="Variable Type">Independent</Qualifier>
+              <Qualifier name="Field Variable">Temperature</Qualifier>
+              <Qualifier name="Default Data">23</Qualifier>
+              <Qualifier name="Field Units">C</Qualifier>
+              <Qualifier name="Upper Limit">1220</Qualifier>
+              <Qualifier name="Lower Limit">-270.1</Qualifier>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr4">
+            <Data format="string">-</Data>
+            <Qualifier name="Behavior">Isotropic</Qualifier>
+            <Qualifier name="Derive from">Young's Modulus and Poisson's Ratio</Qualifier>
+            <Qualifier name="Field Variable Compatible">Temperature</Qualifier>
+            <ParameterValue parameter="pa6" format="string">
+              <Data>Interpolation Options</Data>
+              <Qualifier name="AlgorithmType">Linear Multivariate (Qhull)</Qualifier>
+              <Qualifier name="Normalized">True</Qualifier>
+              <Qualifier name="Cached">True</Qualifier>
+              <Qualifier name="ExtrapolationType">Projection to the Bounding Box</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa9" format="float">
+              <Data>221800000000,220300000000,217400000000,214100000000,211400000000,208100000000,203600000000,197800000000,190700000000,182300000000,172600000000,161600000000,149300000000,135800000000,127700000000,122400000000,117100000000,111800000000,106600000000,101300000000</Data>
+              <Qualifier name="Variable Type">Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa10" format="float">
+              <Data>0.29,0.29,0.29,0.29,0.29,0.29,0.29,0.29,0.29,0.29,0.29,0.29,0.29,0.29,0.29,0.29,0.29,0.29,0.29,0.29</Data>
+              <Qualifier name="Variable Type">Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa11" format="float">
+              <Data>176031746031.746,174841269841.27,172539682539.682,169920634920.635,167777777777.778,165158730158.73,161587301587.302,156984126984.127,151349206349.206,144682539682.54,136984126984.127,128253968253.968,118492063492.063,107777777777.778,101349206349.206,97142857142.8571,92936507936.5079,88730158730.1587,84603174603.1746,80396825396.8254</Data>
+              <Qualifier name="Variable Type">Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa12" format="float">
+              <Data>85968992248.062,85387596899.2248,84263565891.4729,82984496124.031,81937984496.124,80658914728.6822,78914728682.1705,76666666666.6667,73914728682.1705,70658914728.6822,66899224806.2015,62635658914.7287,57868217054.2636,52635658914.7287,49496124031.0078,47441860465.1163,45387596899.2248,43333333333.3333,41317829457.3643,39263565891.4729</Data>
+              <Qualifier name="Variable Type">Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa8" format="float">
+              <Data>-260.2,-182.3,-104.4,-26.47,51.43,129.3,207.2,285.1,363,440.9,518.8,596.7,674.6,752.5,830.4,908.3,986.2,1064,1142,1220</Data>
+              <Qualifier name="Variable Type">Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent</Qualifier>
+              <Qualifier name="Field Variable">Temperature</Qualifier>
+              <Qualifier name="Default Data">23</Qualifier>
+              <Qualifier name="Field Units">C</Qualifier>
+              <Qualifier name="Upper Limit">1220</Qualifier>
+              <Qualifier name="Lower Limit">-270.1</Qualifier>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr5">
+            <Data format="string">-</Data>
+            <Qualifier name="Definition">Multilinear</Qualifier>
+            <ParameterValue parameter="pa13" format="float">
+              <Data>710400000,743200000,773100000,800100000,824100000,845200000,863400000,878700000,891100000,900600000</Data>
+              <Qualifier name="Variable Type">Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa14" format="float">
+              <Data>0,0.005556,0.01111,0.01667,0.02222,0.02778,0.03333,0.03889,0.04444,0.05</Data>
+              <Qualifier name="Variable Type">Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa8" format="float">
+              <Data>20,20,20,20,20,20,20,20,20,20</Data>
+              <Qualifier name="Variable Type">Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent</Qualifier>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr6">
+            <Data format="string">-</Data>
+            <Qualifier name="Interpolation">Semi-Log</Qualifier>
+            <Qualifier name="Field Variable Compatible">Mean Stress</Qualifier>
+            <ParameterValue parameter="pa15" format="float">
+              <Data>676600000,632000000,591200000,553400000,518200000,485300000,454600000,425800000,398900000,373700000,350000000,383800000,369000000,354700000,340700000,327000000,313600000,300400000,287600000,275000000,262800000,250900000,206200000,201800000,197400000,193000000,188500000,184000000,179400000,174700000,170000000,165200000,160400000</Data>
+              <Qualifier name="Variable Type">Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa16" format="float">
+              <Data>1000,3162,10000,31620,100000,316200,1000000,3162000,10000000,31620000,100000000,1000,3162,10000,31620,100000,316200,1000000,3162000,10000000,31620000,100000000,1000,3162,10000,31620,100000,316200,1000000,3162000,10000000,31620000,100000000</Data>
+              <Qualifier name="Variable Type">Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa17" format="float">
+              <Data>-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,0,0,0,0,0,0,0,0,0,0,0,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5</Data>
+              <Qualifier name="Variable Type">Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent</Qualifier>
+              <Qualifier name="Field Variable">R-Ratio</Qualifier>
+              <Qualifier name="Default Data">-1</Qualifier>
+              <Qualifier name="Upper Limit">0.5</Qualifier>
+              <Qualifier name="Lower Limit">-1</Qualifier>
+              <Qualifier name="Field Units">
+              </Qualifier>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr7">
+            <Data format="string">-</Data>
+            <ParameterValue parameter="pa20" format="float">
+              <Data>659100000</Data>
+              <Qualifier name="Variable Type">Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa8" format="float">
+              <Data>23</Data>
+              <Qualifier name="Variable Type">Independent</Qualifier>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr8">
+            <Data format="string">-</Data>
+            <ParameterValue parameter="pa21" format="float">
+              <Data>892700000</Data>
+              <Qualifier name="Variable Type">Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa8" format="float">
+              <Data>23</Data>
+              <Qualifier name="Variable Type">Independent</Qualifier>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr9">
+            <Data format="string">-</Data>
+            <Qualifier name="Definition">Secant</Qualifier>
+            <Qualifier name="Behavior">Isotropic</Qualifier>
+            <Qualifier name="Field Variable Compatible">Temperature</Qualifier>
+            <ParameterValue parameter="pa6" format="string">
+              <Data>Interpolation Options</Data>
+              <Qualifier name="AlgorithmType">Linear Multivariate (Qhull)</Qualifier>
+              <Qualifier name="Normalized">True</Qualifier>
+              <Qualifier name="Cached">True</Qualifier>
+              <Qualifier name="ExtrapolationType">Projection to the Bounding Box</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa22" format="float">
+              <Data>6.847e-06,8.218e-06,9.196e-06,9.896e-06,1.041e-05,1.081e-05,1.114e-05,1.145e-05,1.175e-05,1.205e-05,1.236e-05,1.267e-05,1.298e-05,1.327e-05,1.353e-05,1.376e-05,1.396e-05,1.416e-05,1.433e-05,1.449e-05,1.462e-05,1.474e-05,1.483e-05,1.486e-05,1.296e-05,1.095e-05,1.123e-05,1.172e-05</Data>
+              <Qualifier name="Variable Type">Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa8" format="float">
+              <Data>-270.1,-227.9,-185.7,-143.5,-101.3,-59.04,-16.82,25.41,67.63,109.9,152.1,194.3,236.5,278.7,321,363.2,405.4,447.6,489.9,532.1,574.3,616.5,658.7,701,743.2,785.4,827.6,869.9</Data>
+              <Qualifier name="Variable Type">Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent</Qualifier>
+              <Qualifier name="Field Variable">Temperature</Qualifier>
+              <Qualifier name="Default Data">23</Qualifier>
+              <Qualifier name="Field Units">C</Qualifier>
+              <Qualifier name="Upper Limit">1220</Qualifier>
+              <Qualifier name="Lower Limit">-270.1</Qualifier>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr10">
+            <Data format="string">-</Data>
+            <Qualifier name="Definition">Secant</Qualifier>
+            <Qualifier name="Behavior">Isotropic</Qualifier>
+            <ParameterValue parameter="pa23" format="float">
+              <Data>20</Data>
+              <Qualifier name="Variable Type">Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa3" format="string">
+              <Data>Coefficient of Thermal Expansion</Data>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr11">
+            <Data format="string">-</Data>
+            <Qualifier name="Behavior">Isotropic</Qualifier>
+            <Qualifier name="Field Variable Compatible">Temperature</Qualifier>
+            <ParameterValue parameter="pa6" format="string">
+              <Data>Interpolation Options</Data>
+              <Qualifier name="AlgorithmType">Linear Multivariate (Qhull)</Qualifier>
+              <Qualifier name="Normalized">True</Qualifier>
+              <Qualifier name="Cached">True</Qualifier>
+              <Qualifier name="ExtrapolationType">Projection to the Bounding Box</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa24" format="float">
+              <Data>52.09,50.89,49.45,47.78,45.89,43.8,41.52,39.06,36.44,33.67,30.76,27.72,25.35,29.16,31.76,33.14,33.31,32.26,30</Data>
+              <Qualifier name="Variable Type">Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa8" format="float">
+              <Data>19.85,85.41,151,216.5,282.1,347.6,413.2,478.7,544.3,609.9,675.4,741,806.5,872.1,937.6,1003,1069,1134,1200</Data>
+              <Qualifier name="Variable Type">Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent</Qualifier>
+              <Qualifier name="Field Variable">Temperature</Qualifier>
+              <Qualifier name="Default Data">23</Qualifier>
+              <Qualifier name="Field Units">C</Qualifier>
+              <Qualifier name="Upper Limit">1220</Qualifier>
+              <Qualifier name="Lower Limit">-270.1</Qualifier>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr12">
+            <Data format="string">-</Data>
+            <Qualifier name="Definition">Constant Pressure</Qualifier>
+            <Qualifier name="Field Variable Compatible">Temperature</Qualifier>
+            <Qualifier name="Symbol">Cᵨ</Qualifier>
+            <ParameterValue parameter="pa6" format="string">
+              <Data>Interpolation Options</Data>
+              <Qualifier name="AlgorithmType">Linear Multivariate (Qhull)</Qualifier>
+              <Qualifier name="Normalized">True</Qualifier>
+              <Qualifier name="Cached">True</Qualifier>
+              <Qualifier name="ExtrapolationType">Projection to the Bounding Box</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa25" format="float">
+              <Data>479.8,490.8,508.5,532.3,561.5,595.6,633.9,675.8,720.6,767.8</Data>
+              <Qualifier name="Variable Type">Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent,Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa8" format="float">
+              <Data>19.85,92.07,164.3,236.5,308.7,381,453.2,525.4,597.6,669.9</Data>
+              <Qualifier name="Variable Type">Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent,Independent</Qualifier>
+              <Qualifier name="Field Variable">Temperature</Qualifier>
+              <Qualifier name="Default Data">23</Qualifier>
+              <Qualifier name="Field Units">C</Qualifier>
+              <Qualifier name="Upper Limit">1220</Qualifier>
+              <Qualifier name="Lower Limit">-270.1</Qualifier>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr13">
+            <Data format="string">-</Data>
+            <Qualifier name="Behavior">Isotropic</Qualifier>
+            <ParameterValue parameter="pa26" format="float">
+              <Data>1.744e-07</Data>
+              <Qualifier name="Variable Type">Dependent</Qualifier>
+            </ParameterValue>
+            <ParameterValue parameter="pa8" format="float">
+              <Data>23</Data>
+              <Qualifier name="Variable Type">Independent</Qualifier>
+            </ParameterValue>
+          </PropertyData>
+          <PropertyData property="pr14">
+            <Data format="string">-</Data>
+            <Qualifier name="MaterialElectromagneticProperties">False</Qualifier>
+            <Qualifier name="Display">False</Qualifier>
+          </PropertyData>
+          <PropertyData property="pr15">
+            <Data format="string">-</Data>
+            <Qualifier name="guid">56526c84-4a02-4a16-aafb-cb3ac995cad6</Qualifier>
+            <Qualifier name="Display">False</Qualifier>
+          </PropertyData>
+          <PropertyData property="pr16">
+            <Data format="string">-</Data>
+            <Qualifier name="Data version">1</Qualifier>
+            <Qualifier name="Data link version">1</Qualifier>
+            <Qualifier name="Database key">Main</Qualifier>
+            <Qualifier name="History guid">56526c84-4a02-4a16-aafb-cb3ac995cad6</Qualifier>
+            <Qualifier name="Version guid">56526c84-4a02-4a16-aafb-cb3ac995cad6</Qualifier>
+            <Qualifier name="Model guid">4E957B12-2E45-44E6-9185-4C722C2A9A78</Qualifier>
+            <Qualifier name="Model version">0</Qualifier>
+            <Qualifier name="Granta data">True</Qualifier>
+            <Qualifier name="Granta Material Data for Simulation">True</Qualifier>
+            <Qualifier name="Display">False</Qualifier>
+          </PropertyData>
+          <PropertyData property="pr17">
+            <Data format="string">-</Data>
+            <Qualifier name="Stateless Name">Carbon steel</Qualifier>
+            <Qualifier name="State">Solid</Qualifier>
+            <Qualifier name="Is Default State">true</Qualifier>
+            <Qualifier name="Display">False</Qualifier>
+          </PropertyData>
+        </BulkDetails>
+      </Material>
+      <Metadata>
+        <ParameterDetails id="pa0">
+          <Name>Red</Name>
+          <Unitless />
+        </ParameterDetails>
+        <ParameterDetails id="pa1">
+          <Name>Green</Name>
+          <Unitless />
+        </ParameterDetails>
+        <ParameterDetails id="pa2">
+          <Name>Blue</Name>
+          <Unitless />
+        </ParameterDetails>
+        <ParameterDetails id="pa3">
+          <Name>Material Property</Name>
+          <Unitless />
+        </ParameterDetails>
+        <ParameterDetails id="pa4">
+          <Name>Opacity</Name>
+          <Unitless />
+        </ParameterDetails>
+        <ParameterDetails id="pa5">
+          <Name>Metallic Finish</Name>
+          <Unitless />
+        </ParameterDetails>
+        <ParameterDetails id="pa6">
+          <Name>Options Variable</Name>
+          <Unitless />
+        </ParameterDetails>
+        <ParameterDetails id="pa7">
+          <Name>Density</Name>
+          <Units name="Density">
+            <Unit>
+              <Name>kg</Name>
+            </Unit>
+            <Unit power="-3">
+              <Name>m</Name>
+            </Unit>
+          </Units>
+        </ParameterDetails>
+        <ParameterDetails id="pa8">
+          <Name>Temperature</Name>
+          <Units name="Temperature">
+            <Unit>
+              <Name>C</Name>
+            </Unit>
+          </Units>
+        </ParameterDetails>
+        <ParameterDetails id="pa9">
+          <Name>Young's Modulus</Name>
+          <Units name="Stress">
+            <Unit>
+              <Name>Pa</Name>
+            </Unit>
+          </Units>
+        </ParameterDetails>
+        <ParameterDetails id="pa10">
+          <Name>Poisson's Ratio</Name>
+          <Unitless />
+        </ParameterDetails>
+        <ParameterDetails id="pa11">
+          <Name>Bulk Modulus</Name>
+          <Units name="Stress">
+            <Unit>
+              <Name>Pa</Name>
+            </Unit>
+          </Units>
+        </ParameterDetails>
+        <ParameterDetails id="pa12">
+          <Name>Shear Modulus</Name>
+          <Units name="Stress">
+            <Unit>
+              <Name>Pa</Name>
+            </Unit>
+          </Units>
+        </ParameterDetails>
+        <ParameterDetails id="pa13">
+          <Name>Stress</Name>
+          <Units name="Stress">
+            <Unit>
+              <Name>Pa</Name>
+            </Unit>
+          </Units>
+        </ParameterDetails>
+        <ParameterDetails id="pa14">
+          <Name>Plastic Strain</Name>
+          <Units name="Strain">
+            <Unit>
+              <Name>m</Name>
+            </Unit>
+            <Unit power="-1">
+              <Name>m</Name>
+            </Unit>
+          </Units>
+        </ParameterDetails>
+        <ParameterDetails id="pa15">
+          <Name>Alternating Stress</Name>
+          <Units name="Stress">
+            <Unit>
+              <Name>Pa</Name>
+            </Unit>
+          </Units>
+        </ParameterDetails>
+        <ParameterDetails id="pa16">
+          <Name>Cycles</Name>
+          <Unitless />
+        </ParameterDetails>
+        <ParameterDetails id="pa17">
+          <Name>R-Ratio</Name>
+          <Unitless />
+        </ParameterDetails>
+        <ParameterDetails id="pa20">
+          <Name>Tensile Yield Strength</Name>
+          <Units name="Stress">
+            <Unit>
+              <Name>Pa</Name>
+            </Unit>
+          </Units>
+        </ParameterDetails>
+        <ParameterDetails id="pa21">
+          <Name>Tensile Ultimate Strength</Name>
+          <Units name="Stress">
+            <Unit>
+              <Name>Pa</Name>
+            </Unit>
+          </Units>
+        </ParameterDetails>
+        <ParameterDetails id="pa22">
+          <Name>Coefficient of Thermal Expansion</Name>
+          <Units name="InvTemp1">
+            <Unit power="-1">
+              <Name>C</Name>
+            </Unit>
+          </Units>
+        </ParameterDetails>
+        <ParameterDetails id="pa23">
+          <Name>Zero-Thermal-Strain Reference Temperature</Name>
+          <Units name="Temperature">
+            <Unit>
+              <Name>C</Name>
+            </Unit>
+          </Units>
+        </ParameterDetails>
+        <ParameterDetails id="pa24">
+          <Name>Thermal Conductivity</Name>
+          <Units name="Thermal Conductivity">
+            <Unit>
+              <Name>W</Name>
+            </Unit>
+            <Unit power="-1">
+              <Name>m</Name>
+            </Unit>
+            <Unit power="-1">
+              <Name>C</Name>
+            </Unit>
+          </Units>
+        </ParameterDetails>
+        <ParameterDetails id="pa25">
+          <Name>Specific Heat</Name>
+          <Units name="Specific Heat Capacity">
+            <Unit>
+              <Name>J</Name>
+            </Unit>
+            <Unit power="-1">
+              <Name>kg</Name>
+            </Unit>
+            <Unit power="-1">
+              <Name>C</Name>
+            </Unit>
+          </Units>
+        </ParameterDetails>
+        <ParameterDetails id="pa26">
+          <Name>Resistivity</Name>
+          <Units name="Electrical Resistivity">
+            <Unit>
+              <Name>kg</Name>
+            </Unit>
+            <Unit power="3">
+              <Name>m</Name>
+            </Unit>
+            <Unit power="-2">
+              <Name>A</Name>
+            </Unit>
+            <Unit power="-3">
+              <Name>s</Name>
+            </Unit>
+          </Units>
+        </ParameterDetails>
+        <ParameterDetails id="pa18">
+          <Name>Yield Strength</Name>
+          <Units name="Stress">
+            <Unit>
+              <Name>Pa</Name>
+            </Unit>
+          </Units>
+        </ParameterDetails>
+        <ParameterDetails id="pa19">
+          <Name>Tangent Modulus</Name>
+          <Units name="Stress">
+            <Unit>
+              <Name>Pa</Name>
+            </Unit>
+          </Units>
+        </ParameterDetails>
+        <PropertyDetails id="pr0">
+          <Unitless />
+          <Name>Color</Name>
+        </PropertyDetails>
+        <PropertyDetails id="pr1">
+          <Unitless />
+          <Name>Opacity</Name>
+        </PropertyDetails>
+        <PropertyDetails id="pr2">
+          <Unitless />
+          <Name>Metallic Finish</Name>
+        </PropertyDetails>
+        <PropertyDetails id="pr3">
+          <Unitless />
+          <Name>Density</Name>
+        </PropertyDetails>
+        <PropertyDetails id="pr4">
+          <Unitless />
+          <Name>Elasticity</Name>
+        </PropertyDetails>
+        <PropertyDetails id="pr5">
+          <Unitless />
+          <Name>Isotropic Hardening</Name>
+        </PropertyDetails>
+        <PropertyDetails id="pr6">
+          <Unitless />
+          <Name>S-N Curve</Name>
+        </PropertyDetails>
+        <PropertyDetails id="pr7">
+          <Unitless />
+          <Name>Tensile Yield Strength</Name>
+        </PropertyDetails>
+        <PropertyDetails id="pr8">
+          <Unitless />
+          <Name>Tensile Ultimate Strength</Name>
+        </PropertyDetails>
+        <PropertyDetails id="pr9">
+          <Unitless />
+          <Name>Coefficient of Thermal Expansion</Name>
+        </PropertyDetails>
+        <PropertyDetails id="pr10">
+          <Unitless />
+          <Name>Zero-Thermal-Strain Reference Temperature</Name>
+        </PropertyDetails>
+        <PropertyDetails id="pr11">
+          <Unitless />
+          <Name>Thermal Conductivity</Name>
+        </PropertyDetails>
+        <PropertyDetails id="pr12">
+          <Unitless />
+          <Name>Specific Heat</Name>
+        </PropertyDetails>
+        <PropertyDetails id="pr13">
+          <Unitless />
+          <Name>Resistivity</Name>
+        </PropertyDetails>
+        <PropertyDetails id="pr14">
+          <Unitless />
+          <Name>Compatibility Info</Name>
+        </PropertyDetails>
+        <PropertyDetails id="pr15">
+          <Unitless />
+          <Name>Material Unique Id</Name>
+        </PropertyDetails>
+        <PropertyDetails id="pr16">
+          <Unitless />
+          <Name>Granta material details</Name>
+        </PropertyDetails>
+        <PropertyDetails id="pr17">
+          <Unitless />
+          <Name>State Info</Name>
+        </PropertyDetails>
+      </Metadata>
+    </MatML_Doc>
+  </Materials>
+  <ANSYSWBTransferData>
+    <Materials>
+      <Material>
+        <Name>Low alloy steel, 4340, hardened &amp; temper at 315°C</Name>
+        <DataTransferID>01d572ea-7e1f-4546-8764-cc48655e2a38</DataTransferID>
+        <PreviousTransferIDs>7ffccf73-6624-4cc7-bb63-91ef96aa486b,,</PreviousTransferIDs>
+      </Material>
+      <Material>
+        <Name>Structural steel, S355J</Name>
+        <DataTransferID>79ae7153-42c0-4ea4-b557-572b1bfaca6d</DataTransferID>
+        <PreviousTransferIDs>c2901432-b403-4532-b13e-52b256ceddb5,,</PreviousTransferIDs>
+      </Material>
+      <Material>
+        <Name>Low alloy steel, 4140, hardened &amp; temper at 650°C</Name>
+        <DataTransferID>6aea1183-5471-4310-be6f-496ecb0ecca4</DataTransferID>
+        <PreviousTransferIDs>97d31b1f-d2f4-4a49-a94f-6f9e053f0428,,</PreviousTransferIDs>
+      </Material>
+      <Material>
+        <Name>Carbon steel, 1040, hardened &amp; tempered</Name>
+        <DataTransferID>3a059c08-3fd3-4c45-8d27-64df6f8316f7</DataTransferID>
+        <PreviousTransferIDs>56526c84-4a02-4a16-aafb-cb3ac995cad6,,</PreviousTransferIDs>
+      </Material>
+    </Materials>
+  </ANSYSWBTransferData>
+</EngineeringData>
