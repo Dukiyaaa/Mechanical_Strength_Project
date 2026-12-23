@@ -1,6 +1,13 @@
 # ANSYS regenerated solver working directories (large scratch/output; not source)
 ANSYS/Round1_Fatigue/*_Mech_Files/
+ANSYS/*_Mech_Files/
 *.mech_lock
+
+# SolidWorks temporary lock files (created while the user has a document open)
+~$*
+
+# Pre-update working backup; the final R2 evidence is in Round2_Final/Native_Screenshots
+ANSYS/Round2_Final/backup_before_geometry_update.mechdb
 
 # Downloaded reference cache
 ANSYS/_refs/

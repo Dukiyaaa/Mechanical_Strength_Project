@@ -1,0 +1,65 @@
+[
+  {
+    "file": "01_R2静力_总变形.png",
+    "source_chat_attachment_sha256": "448f5d193c1f52ec7a00944fc2e11ef96f4126f40c084e80098c9a9f68000b07",
+    "pixel_size": [
+      1360,
+      701
+    ],
+    "note": "用户本人从ANSYS Mechanical 2024 R2结果界面所发截图；仅从附件转存为PNG，无绘图修改。"
+  },
+  {
+    "file": "02_R2静力_等效应力_vonMises.png",
+    "source_chat_attachment_sha256": "0ddff1966f123a989bf4f5b1875abec536581dc45b88d615190b410a287fd217",
+    "pixel_size": [
+      1308,
+      727
+    ],
+    "note": "用户本人从ANSYS Mechanical 2024 R2结果界面所发截图；仅从附件转存为PNG，无绘图修改。"
+  },
+  {
+    "file": "03_R2静力_等效塑性应变.png",
+    "source_chat_attachment_sha256": "a3867780c2c8d882202b325770f1e035795e3a838c830dd907ecea3d17f132b9",
+    "pixel_size": [
+      1302,
+      694
+    ],
+    "note": "用户本人从ANSYS Mechanical 2024 R2结果界面所发截图；仅从附件转存为PNG，无绘图修改。"
+  },
+  {
+    "file": "04_R2静力_固定端力反应.png",
+    "source_chat_attachment_sha256": "afd7c9315ddeae8f432dd9ed63f65e007129421c6993ef636f069a14c77a46e0",
+    "pixel_size": [
+      1298,
+      696
+    ],
+    "note": "用户本人从ANSYS Mechanical 2024 R2结果界面所发截图；仅从附件转存为PNG，无绘图修改。"
+  },
+  {
+    "file": "05_R2随机振动_1sigma_等效应力.png",
+    "source_chat_attachment_sha256": "f10b787ebe17ebd6e01c55e041fab105c14db5f646f6fa0705428c28392e70f2",
+    "pixel_size": [
+      1334,
+      986
+    ],
+    "note": "用户本人从ANSYS Mechanical 2024 R2结果界面所发截图；仅从附件转存为PNG，无绘图修改。"
+  },
+  {
+    "file": "06_R2随机振动_Steinberg疲劳_寿命.png",
+    "source_chat_attachment_sha256": "2e28f62c688e507d0c728542cecb4e3dc8457c344b65745374424fc93e579293",
+    "pixel_size": [
+      1369,
+      1002
+    ],
+    "note": "用户本人从ANSYS Mechanical 2024 R2结果界面所发截图；仅从附件转存为PNG，无绘图修改。"
+  },
+  {
+    "file": "07_R2随机振动_Steinberg疲劳_损伤.png",
+    "source_chat_attachment_sha256": "ce0b425135e54bc4585b1fdbfcae15bb67a6dd1ad1c3fd7473b30f1d5779880c",
+    "pixel_size": [
+      1366,
+      1005
+    ],
+    "note": "用户本人从ANSYS Mechanical 2024 R2结果界面所发截图；仅从附件转存为PNG，无绘图修改。"
+  }
+]

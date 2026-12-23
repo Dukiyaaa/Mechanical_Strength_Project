@@ -1,0 +1,155 @@
+{
+  "schema": "f1_wheel_quick_release_final_results_v1",
+  "updated": "2026-12-23T15:05:00+08:00",
+  "status": "FINAL_ROUND2_ARCHIVED_NO_FURTHER_ANALYSIS",
+  "user_instruction": "R2 is final model/analysis round; no further CAD/ANSYS optimization. This archive is for handover/report only.",
+  "units": {
+    "length": "m",
+    "mass": "kg",
+    "stress": "Pa",
+    "frequency": "Hz",
+    "fatigue_life": "s",
+    "damage": "per 90 s exposure lap"
+  },
+  "loads": {
+    "remote_force_X_N": -58967.71,
+    "remote_force_Y_N": 91399.61,
+    "remote_force_Z_N": 0.0,
+    "moment_X_Nm": 414.787155,
+    "moment_Y_Nm": 0.0,
+    "moment_Z_Nm": 0.0,
+    "display_rounding": {
+      "remote_force_X_N": -58968,
+      "remote_force_Y_N": 91400,
+      "moment_X_Nm": 414.79
+    },
+    "damping_ratio": 0.02,
+    "modal_modes": 200
+  },
+  "mass_kg": {
+    "baseline_v3_total": 56.079974209296424,
+    "baseline_v3_nonwheel": 27.594399032165864,
+    "R2_total": 50.782981843185425,
+    "R2_nonwheel": 22.23405656697828,
+    "R2_shaft": 19.547090007928155,
+    "baseline_shaft": 24.90743247311574,
+    "R2_wheel": 28.548925276207147,
+    "baseline_wheel": 28.48557517713056,
+    "nut": 2.538351396140661,
+    "key": 0.14861516290945523
+  },
+  "mass_change": {
+    "total_kg": -5.296992366110999,
+    "total_pct": -9.445425824095533,
+    "nonwheel_kg": -5.3603424651875855,
+    "nonwheel_pct": -19.425472752420568,
+    "shaft_kg": -5.3603424651875855,
+    "wheel_kg": 0.06335009907658673,
+    "wheel_pct": 0.22239361038933758
+  },
+  "R1_final_200_modes": {
+    "project": "ANSYS/Round1_Fatigue/Round1_CandidateA.mechdb",
+    "wheel_material": "ANSYS library approximate AISI 4140, quenched & tempered 205 C; yield 1634 MPa, UTS 1764 MPa",
+    "static_P95_max_von_mises_MPa": 1032.3313218691826,
+    "static_PEEQ_max": 0.0,
+    "static_nominal_yield_safety_factor": 1.5828251699671485,
+    "random_vibration_1sigma_von_mises_max_MPa": 260.42,
+    "random_vibration_1sigma_directional_X_max_mm": 0.6367,
+    "fatigue_method": "Steinberg, equivalent von-Mises, exposure 90 s",
+    "fatigue_life_min_s": 56374.0,
+    "fatigue_damage_max_per_lap": 0.0015965,
+    "fatigue_life_laps_at90s": 626.3777777777777,
+    "fatigue_life_h": 15.659444444444444,
+    "mode_sensitivity_life_s_by_modes": {
+      "20": 910890,
+      "40": 157730,
+      "80": 46205,
+      "120": 61794,
+      "160": 49201,
+      "200": 56374
+    },
+    "note": "R1 static total deformation from an earlier coarse-mesh GUI run is not included for comparison; R1/R2 R2 deformation/stress were not produced on an identical mesh. R2 total deformation is from final R2 mesh."
+  },
+  "R2_final": {
+    "project": "ANSYS/Round2_WheelR10.mechdb",
+    "geometry_step": "SW/Round2/装配体_R2_final.STEP",
+    "changes": [
+      "车轮_R2: R10 root fillet at wheel-hub/right large-end-disk root",
+      "车轴_R2: Ø40 mm coaxial blind hole from tail end, depth 300 mm; overall length unchanged 500 mm"
+    ],
+    "mesh_structural_nodes": 52768,
+    "mesh_structural_elements": 24627,
+    "mesh_note": "GUI structural solid mesh; RST grid includes additional pilot/dummy entries. Face sizing 8 mm on full wheel large-end annular face; other regions coarse. Not a formal mesh convergence study.",
+    "static": {
+      "status": "RUN COMPLETED; linear elastic; no PEEQ",
+      "total_deformation_max_mm": 6.6575,
+      "total_deformation_max_m": 0.0066575,
+      "von_mises_max_Pa": 1119000000.0,
+      "von_mises_max_MPa": 1119.0083237,
+      "max_location": "wheel hub root / outer end transition, r about 68.3 mm",
+      "PEEQ_max": 0.0,
+      "wheel_library_yield_MPa": 1634.0,
+      "wheel_library_UTS_MPa": 1764.0,
+      "nominal_yield_safety_factor": 1.4602214884310964
+    },
+    "modal": {
+      "modes": 200,
+      "frequency_min_Hz": 131.88315000833853,
+      "frequency_max_Hz": 10102.403293860149,
+      "first_8_Hz": [
+        131.88315000833853,
+        133.18425756256656,
+        199.1615883465558,
+        199.25870376061252,
+        206.19215720271492,
+        206.62106678864208,
+        263.2369225106261,
+        275.2899580500082
+      ],
+      "last_5_Hz": [
+        9878.275501698816,
+        9957.292718254861,
+        10053.536705959714,
+        10071.846321031604,
+        10102.403293860149
+      ],
+      "full_frequency_csv": "ANSYS/Round2_Final/Final_Modal_200_frequencies.csv",
+      "runtime_s": 69
+    },
+    "random_vibration": {
+      "status": "RUN COMPLETED with warnings; 1 sigma relative response",
+      "max_von_mises_1sigma_Pa": 248710000.0,
+      "max_von_mises_1sigma_MPa": 248.71,
+      "runtime_s": 248,
+      "excitation": "APDL command macro: three nodal PSD excitations at pilot node 52769; F1->-X, F2->+Y, T->+MX"
+    },
+    "fatigue": {
+      "method": "ANSYS Mechanical Fatigue Tool, Steinberg, equivalent von-Mises, 90 s exposure per lap",
+      "life_min_s": 14554.0,
+      "damage_max_per_lap": 0.0061837,
+      "life_min_h": 4.042777777777777,
+      "life_laps_at90s_per_lap": 161.7111111111111,
+      "cycles_by_damage_reciprocal": 161.7154777883791,
+      "miner_damage_at_44_laps": 0.2720828,
+      "miner_damage_at_78_laps": 0.4823286,
+      "life_margin_over_78_laps": 2.073219373219373,
+      "max_life_display_cap": 1e+35,
+      "min_damage_display_floor": 1e-35
+    }
+  },
+  "R2_vs_R1": {
+    "static_stress_change_pct": 8.39623868758299,
+    "static_yield_safety_change_pct": -7.746,
+    "random_vibration_stress_change_pct": -4.496582443744723,
+    "fatigue_life_change_pct": -74.183134068897,
+    "fatigue_damage_change_pct": 287.3285311619167
+  },
+  "caveats": [
+    "All five contacts are program-default bonded; no explicit thread geometry, preload, friction or contact calibration.",
+    "ANSYS materials/S-N are library approximations, not certified material curves; fatigue tool uses built-in library S-N.",
+    "PSD came from one random realization, zero-mean stationary approximation after removing time mean; 90 s per lap and 0.09 s pulse spacing are assumptions, not measured/题目给定 duration.",
+    "2% constant damping assumed; not experimentally identified.",
+    "Static model includes material nonlinearity capability of library cards, but R2 result is fully elastic PEEQ=0. No formal mesh independence study for R2.",
+    "Random-vibration log includes warnings: possible MPC/contact overconstraint/overlap and negative diagonal terms of modal covariance matrix; solver explicitly warns 1-sigma results may be affected. Treat random response and fatigue estimate as model-based conditional course results, not test certification."
+  ]
+}
