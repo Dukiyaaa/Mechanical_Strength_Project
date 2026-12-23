@@ -1,0 +1,12 @@
+# ANSYS regenerated solver working directories (large scratch/output; not source)
+ANSYS/Round1_Fatigue/*_Mech_Files/
+*.mech_lock
+
+# Downloaded reference cache
+ANSYS/_refs/
+
+# Python caches and large intermediate arrays from the earlier offline screening
+__pycache__/
+*.pyc
+ANSYS/Round1_Fatigue/AI_Calculation/work/
+ANSYS/Round1_Fatigue/AI_Calculation/results/

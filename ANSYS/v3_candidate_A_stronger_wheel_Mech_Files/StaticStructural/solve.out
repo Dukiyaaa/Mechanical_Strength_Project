@@ -114,13 +114,13 @@
   DISTRIBUTED MEMORY PARALLEL REQUESTED
        4 PARALLEL PROCESSES REQUESTED WITH SINGLE THREAD PER PROCESS
     TOTAL OF     4 CORES REQUESTED
-  INPUT FILE NAME              = D:\MAIN\Mechanical_Strength_Project\ANSYS\v3_candidate_A_stronger_wheel_Mech_Files\StaticStructural\dummy.dat
-  OUTPUT FILE NAME             = D:\MAIN\Mechanical_Strength_Project\ANSYS\v3_candidate_A_stronger_wheel_Mech_Files\StaticStructural\solve.out
+  INPUT FILE NAME              = D:\MAIN\Mechanical_Strength_Project\ANSYS\v3_path_test_Mech_Files\StaticStructural\dummy.dat
+  OUTPUT FILE NAME             = D:\MAIN\Mechanical_Strength_Project\ANSYS\v3_path_test_Mech_Files\StaticStructural\solve.out
   START-UP FILE MODE           = NOREAD
   STOP FILE MODE               = NOREAD
 
  RELEASE= 2024 R2              BUILD= 24.2      UP20240603   VERSION=WINDOWS x64 
- CURRENT JOBNAME=file0  23:59:06  DEC 22, 2026 CP=      0.141
+ CURRENT JOBNAME=file0  23:52:36  DEC 22, 2026 CP=      0.188
 
 
  PARAMETER _DS_PROGRESS =     999.0000000    
@@ -129,11 +129,11 @@
 
 
 
- *** NOTE ***                            CP =       0.312   TIME= 23:59:06
+ *** NOTE ***                            CP =       0.359   TIME= 23:52:36
  The /CONFIG,NOELDB command is not valid in a distributed memory         
  parallel solution.  Command is ignored.                                 
 
- *GET  _WALLSTRT  FROM  ACTI  ITEM=TIME WALL  VALUE=  23.9850000    
+ *GET  _WALLSTRT  FROM  ACTI  ITEM=TIME WALL  VALUE=  23.8766667    
 
  TITLE= 
  --____                                                                        
@@ -148,17 +148,17 @@
  SET PARAMETER DIMENSIONS ON  _WB_PROJECTSCRATCH_DIR
   TYPE=STRI  DIMENSIONS=      248        1        1
 
- PARAMETER _WB_PROJECTSCRATCH_DIR(1) = D:\MAIN\Mechanical_Strength_Project\ANSYS\v3_candidate_A_stronger_wheel_Mech_Files\StaticStructural\
+ PARAMETER _WB_PROJECTSCRATCH_DIR(1) = D:\MAIN\Mechanical_Strength_Project\ANSYS\v3_path_test_Mech_Files\StaticStructural\
 
  SET PARAMETER DIMENSIONS ON  _WB_SOLVERFILES_DIR
   TYPE=STRI  DIMENSIONS=      248        1        1
 
- PARAMETER _WB_SOLVERFILES_DIR(1) = D:\MAIN\Mechanical_Strength_Project\ANSYS\v3_candidate_A_stronger_wheel_Mech_Files\StaticStructural\
+ PARAMETER _WB_SOLVERFILES_DIR(1) = D:\MAIN\Mechanical_Strength_Project\ANSYS\v3_path_test_Mech_Files\StaticStructural\
 
  SET PARAMETER DIMENSIONS ON  _WB_USERFILES_DIR
   TYPE=STRI  DIMENSIONS=      248        1        1
 
- PARAMETER _WB_USERFILES_DIR(1) = D:\MAIN\Mechanical_Strength_Project\ANSYS\v3_candidate_A_stronger_wheel_Mech_Files\UserFiles\
+ PARAMETER _WB_USERFILES_DIR(1) = D:\MAIN\Mechanical_Strength_Project\ANSYS\v3_path_test_Mech_Files\UserFiles\
  --- Data in consistent MKS units. See Solving Units in the help system for more
 
  MKS UNITS SPECIFIED FOR INTERNAL    
@@ -185,7 +185,7 @@
 
  *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2024 R2          24.2     ***
  Ansys Mechanical Enterprise                       
- 20230322  VERSION=WINDOWS x64   23:59:06  DEC 22, 2026 CP=      0.328
+ 20230322  VERSION=WINDOWS x64   23:52:36  DEC 22, 2026 CP=      0.375
 
  --____                                                                        
 
@@ -220,7 +220,7 @@
 
  *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2024 R2          24.2     ***
  Ansys Mechanical Enterprise                       
- 20230322  VERSION=WINDOWS x64   23:59:06  DEC 22, 2026 CP=      1.125
+ 20230322  VERSION=WINDOWS x64   23:52:36  DEC 22, 2026 CP=      1.016
 
  --____                                                                        
 
@@ -245,7 +245,7 @@
 
 
 
- ***** ROUTINE COMPLETED *****  CP =         1.125
+ ***** ROUTINE COMPLETED *****  CP =         1.016
 
 
  --- Number of total nodes = 28364
@@ -256,7 +256,7 @@
  --- Number of condensed parts = 0
  --- Number of total elements = 19382
 
- *GET  _WALLBSOL  FROM  ACTI  ITEM=TIME WALL  VALUE=  23.9850000    
+ *GET  _WALLBSOL  FROM  ACTI  ITEM=TIME WALL  VALUE=  23.8766667    
  ****************************************************************************
  *************************    SOLUTION       ********************************
  ****************************************************************************
@@ -376,21 +376,21 @@
 
  *ENDIF
 
- *** NOTE ***                            CP =       1.312   TIME= 23:59:06
+ *** NOTE ***                            CP =       1.141   TIME= 23:52:36
  The automatic domain decomposition logic has selected the MESH domain   
  decomposition method with 4 processes per solution.                     
 
  *****  MAPDL SOLVE    COMMAND  *****
 
- *** WARNING ***                         CP =       1.625   TIME= 23:59:06
+ *** WARNING ***                         CP =       1.453   TIME= 23:52:36
  Element shape checking is currently inactive.  Issue SHPP,ON or         
  SHPP,WARN to reactivate, if desired.                                    
 
- *** NOTE ***                            CP =       1.750   TIME= 23:59:06
+ *** NOTE ***                            CP =       1.547   TIME= 23:52:36
  The model data was checked and warning messages were found.             
   Please review output or errors file (                                  
- D:\MAIN\Mechanical_Strength_Project\ANSYS\v3_candidate_A_stronger_wheel 
- l_Mech_Files\StaticStructural\file0.err ) for these warning messages.   
+ D:\MAIN\Mechanical_Strength_Project\ANSYS\v3_path_test_Mech_Files\Stati 
+ icStructural\file0.err ) for these warning messages.                    
 
  *** SELECTION OF ELEMENT TECHNOLOGIES FOR APPLICABLE ELEMENTS ***
       --- GIVE SUGGESTIONS AND RESET THE KEY OPTIONS ---
@@ -411,7 +411,7 @@
 
  *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2024 R2          24.2     ***
  Ansys Mechanical Enterprise                       
- 20230322  VERSION=WINDOWS x64   23:59:07  DEC 22, 2026 CP=      1.750
+ 20230322  VERSION=WINDOWS x64   23:52:36  DEC 22, 2026 CP=      1.562
 
  --____                                                                        
 
@@ -428,20 +428,20 @@
    NEWTON-RAPHSON OPTION . . . . . . . . . . . . .PROGRAM CHOSEN   
    GLOBALLY ASSEMBLED MATRIX . . . . . . . . . . .SYMMETRIC  
 
- *** NOTE ***                            CP =       1.938   TIME= 23:59:07
+ *** NOTE ***                            CP =       1.750   TIME= 23:52:36
  This nonlinear analysis defaults to using the full Newton-Raphson       
  solution procedure.  This can be modified using the NROPT command.      
 
- *** NOTE ***                            CP =       1.938   TIME= 23:59:07
+ *** NOTE ***                            CP =       1.750   TIME= 23:52:36
  The conditions for direct assembly have been met.  No .emat or .erot    
  files will be produced.                                                 
 
- *** NOTE ***                            CP =       2.109   TIME= 23:59:07
+ *** NOTE ***                            CP =       1.812   TIME= 23:52:36
  Internal nodes from 28365 to 28365 are created.                         
  1 internal nodes are used for handling degrees of freedom on pilot      
  nodes of rigid target surfaces.                                         
 
- *** NOTE ***                            CP =       2.422   TIME= 23:59:07
+ *** NOTE ***                            CP =       2.000   TIME= 23:52:36
  Internal nodes from 28365 to 28365 are created.                         
  1 internal nodes are used for handling degrees of freedom on pilot      
  nodes of rigid target surfaces.                                         
@@ -449,12 +449,12 @@
  constant set 10 overlap with other MPC/Lagrange based elements          
  (e.g.26529) in real constant set 14 which can cause overconstraint.     
 
- *** NOTE ***                            CP =       3.125   TIME= 23:59:07
+ *** NOTE ***                            CP =       2.625   TIME= 23:52:36
  Smoothing on certain target nodes (e.g.4376) for pair ID 5 may have     
  accuracy issue.  Please verify element normal of connected target       
  elements (e.g.24505 & 24556).                                           
 
- *** NOTE ***                            CP =       3.547   TIME= 23:59:07
+ *** NOTE ***                            CP =       3.125   TIME= 23:52:37
  Symmetric Deformable- deformable contact pair identified by real        
  constant set 5 and contact element type 5 has been set up.  The         
  companion pair has real constant set ID 6.  Both pairs should have the  
@@ -482,7 +482,7 @@
  Initial penetration/gap is excluded.
  Bonded contact (always) is defined.
 
- *** NOTE ***                            CP =       3.562   TIME= 23:59:07
+ *** NOTE ***                            CP =       3.125   TIME= 23:52:37
  Max.  Initial penetration 1.385692733E-04 was detected between contact  
  element 23912 and target element 24573.                                 
  You may move entire target surface by : x= -1.312225244E-04, y=         
@@ -493,7 +493,7 @@
  ****************************************
   
 
- *** NOTE ***                            CP =       3.562   TIME= 23:59:07
+ *** NOTE ***                            CP =       3.125   TIME= 23:52:37
  Symmetric Deformable- deformable contact pair identified by real        
  constant set 6 and contact element type 5 has been set up.  The         
  companion pair has real constant set ID 5.  Both pairs should have the  
@@ -521,7 +521,7 @@
  Initial penetration/gap is excluded.
  Bonded contact (always) is defined.
 
- *** NOTE ***                            CP =       3.562   TIME= 23:59:07
+ *** NOTE ***                            CP =       3.125   TIME= 23:52:37
  Max.  Initial penetration 8.038174425E-05 was detected between contact  
  element 24254 and target element 23132.                                 
  You may move entire target surface by : x= -4.310232614E-07, y=         
@@ -532,7 +532,7 @@
  ****************************************
   
 
- *** NOTE ***                            CP =       3.562   TIME= 23:59:07
+ *** NOTE ***                            CP =       3.125   TIME= 23:52:37
  Symmetric Deformable- deformable contact pair identified by real        
  constant set 7 and contact element type 7 has been set up.  The         
  companion pair has real constant set ID 8.  Both pairs should have the  
@@ -542,7 +542,7 @@
  Auto surface constraint is built
  Contact algorithm: MPC based approach
 
- *** NOTE ***                            CP =       3.562   TIME= 23:59:07
+ *** NOTE ***                            CP =       3.125   TIME= 23:52:37
  Contact related postprocess items (ETABLE, pressure ...) are not        
  available.                                                              
  Contact detection at: nodal point (normal to target surface)
@@ -556,7 +556,7 @@
  Initial penetration/gap is excluded.
  Bonded contact (always) is defined.
 
- *** NOTE ***                            CP =       3.562   TIME= 23:59:07
+ *** NOTE ***                            CP =       3.125   TIME= 23:52:37
  Min.  Initial gap 8.764283783E-05 was detected between contact element  
  25177 and target element 25279.                                         
  Contact is detected due to initial settings.                            
@@ -566,7 +566,7 @@
  ****************************************
   
 
- *** NOTE ***                            CP =       3.562   TIME= 23:59:07
+ *** NOTE ***                            CP =       3.125   TIME= 23:52:37
  Symmetric Deformable- deformable contact pair identified by real        
  constant set 8 and contact element type 7 has been set up.  The         
  companion pair has real constant set ID 7.  Both pairs should have the  
@@ -576,7 +576,7 @@
  Auto surface constraint is built
  Contact algorithm: MPC based approach
 
- *** NOTE ***                            CP =       3.562   TIME= 23:59:07
+ *** NOTE ***                            CP =       3.125   TIME= 23:52:37
  Contact related postprocess items (ETABLE, pressure ...) are not        
  available.                                                              
  Contact detection at: nodal point (normal to target surface)
@@ -590,7 +590,7 @@
  Initial penetration/gap is excluded.
  Bonded contact (always) is defined.
 
- *** NOTE ***                            CP =       3.562   TIME= 23:59:07
+ *** NOTE ***                            CP =       3.125   TIME= 23:52:37
  Min.  Initial gap 9.999930688E-05 was detected between contact element  
  25212 and target element 25034.                                         
  Contact is detected due to initial settings.                            
@@ -600,7 +600,7 @@
  ****************************************
   
 
- *** NOTE ***                            CP =       3.562   TIME= 23:59:07
+ *** NOTE ***                            CP =       3.125   TIME= 23:52:37
  Symmetric Deformable- deformable contact pair identified by real        
  constant set 9 and contact element type 9 has been set up.  The         
  companion pair has real constant set ID 10.  Both pairs should have     
@@ -611,7 +611,7 @@
  Distributed constraint is built
  Contact algorithm: MPC based approach
 
- *** NOTE ***                            CP =       3.562   TIME= 23:59:07
+ *** NOTE ***                            CP =       3.125   TIME= 23:52:37
  Contact related postprocess items (ETABLE, pressure ...) are not        
  available.                                                              
  Contact detection at: nodal point (normal to target surface)
@@ -632,7 +632,7 @@
  Initial penetration/gap is excluded.
  Bonded contact (always) is defined.
 
- *** NOTE ***                            CP =       3.562   TIME= 23:59:07
+ *** NOTE ***                            CP =       3.141   TIME= 23:52:37
  Max.  Initial penetration 3.240097365E-13 was detected between contact  
  element 25372 and target element 25481.                                 
   
@@ -641,7 +641,7 @@
  ****************************************
   
 
- *** NOTE ***                            CP =       3.562   TIME= 23:59:07
+ *** NOTE ***                            CP =       3.141   TIME= 23:52:37
  Symmetric Deformable- deformable contact pair identified by real        
  constant set 10 and contact element type 9 has been set up.  The        
  companion pair has real constant set ID 9.  Both pairs should have the  
@@ -652,7 +652,7 @@
  Distributed constraint is built
  Contact algorithm: MPC based approach
 
- *** NOTE ***                            CP =       3.562   TIME= 23:59:07
+ *** NOTE ***                            CP =       3.141   TIME= 23:52:37
  Contact related postprocess items (ETABLE, pressure ...) are not        
  available.                                                              
  Contact detection at: nodal point (normal to target surface)
@@ -675,7 +675,7 @@
  Initial penetration/gap is excluded.
  Bonded contact (always) is defined.
 
- *** NOTE ***                            CP =       3.562   TIME= 23:59:07
+ *** NOTE ***                            CP =       3.141   TIME= 23:52:37
  Max.  Initial penetration 5.970624359E-17 was detected between contact  
  element 25408 and target element 25344.                                 
   
@@ -684,7 +684,7 @@
  ****************************************
   
 
- *** NOTE ***                            CP =       3.562   TIME= 23:59:07
+ *** NOTE ***                            CP =       3.141   TIME= 23:52:37
  Symmetric Deformable- deformable contact pair identified by real        
  constant set 11 and contact element type 11 has been set up.  The       
  companion pair has real constant set ID 12.  Both pairs should have     
@@ -712,13 +712,13 @@
  Initial penetration/gap is excluded.
  Bonded contact (always) is defined.
 
- *** NOTE ***                            CP =       3.562   TIME= 23:59:07
+ *** NOTE ***                            CP =       3.141   TIME= 23:52:37
  Max.  Initial penetration 8.326672685E-17 was detected between contact  
  element 26054 and target element 26380.                                 
  ****************************************
   
 
- *** NOTE ***                            CP =       3.562   TIME= 23:59:07
+ *** NOTE ***                            CP =       3.141   TIME= 23:52:37
  Symmetric Deformable- deformable contact pair identified by real        
  constant set 12 and contact element type 11 has been set up.  The       
  companion pair has real constant set ID 11.  Both pairs should have     
@@ -746,13 +746,13 @@
  Initial penetration/gap is excluded.
  Bonded contact (always) is defined.
 
- *** NOTE ***                            CP =       3.562   TIME= 23:59:07
+ *** NOTE ***                            CP =       3.141   TIME= 23:52:37
  Max.  Initial penetration 2.775557562E-17 was detected between contact  
  element 26327 and target element 25639.                                 
  ****************************************
   
 
- *** NOTE ***                            CP =       3.562   TIME= 23:59:07
+ *** NOTE ***                            CP =       3.141   TIME= 23:52:37
  Symmetric Deformable- deformable contact pair identified by real        
  constant set 13 and contact element type 13 has been set up.  The       
  companion pair has real constant set ID 14.  Both pairs should have     
@@ -763,7 +763,7 @@
  Distributed constraint is built
  Contact algorithm: MPC based approach
 
- *** NOTE ***                            CP =       3.562   TIME= 23:59:07
+ *** NOTE ***                            CP =       3.141   TIME= 23:52:37
  Contact related postprocess items (ETABLE, pressure ...) are not        
  available.                                                              
  Contact detection at: nodal point (normal to target surface)
@@ -784,7 +784,7 @@
  Initial penetration/gap is excluded.
  Bonded contact (always) is defined.
 
- *** NOTE ***                            CP =       3.562   TIME= 23:59:07
+ *** NOTE ***                            CP =       3.141   TIME= 23:52:37
  Max.  Initial penetration 2.257911732E-17 was detected between contact  
  element 26470 and target element 26610.                                 
   
@@ -796,7 +796,7 @@
  ****************************************
   
 
- *** NOTE ***                            CP =       3.562   TIME= 23:59:07
+ *** NOTE ***                            CP =       3.141   TIME= 23:52:37
  Symmetric Deformable- deformable contact pair identified by real        
  constant set 14 and contact element type 13 has been set up.  The       
  companion pair has real constant set ID 13.  Both pairs should have     
@@ -807,7 +807,7 @@
  Distributed constraint is built
  Contact algorithm: MPC based approach
 
- *** NOTE ***                            CP =       3.562   TIME= 23:59:07
+ *** NOTE ***                            CP =       3.141   TIME= 23:52:37
  Contact related postprocess items (ETABLE, pressure ...) are not        
  available.                                                              
  Contact detection at: nodal point (normal to target surface)
@@ -830,7 +830,7 @@
  Initial penetration/gap is excluded.
  Bonded contact (always) is defined.
 
- *** NOTE ***                            CP =       3.562   TIME= 23:59:07
+ *** NOTE ***                            CP =       3.141   TIME= 23:52:37
  Max.  Initial penetration 1.590149423E-17 was detected between contact  
  element 26515 and target element 26434.                                 
   
@@ -839,7 +839,7 @@
  ****************************************
   
 
- *** NOTE ***                            CP =       3.562   TIME= 23:59:07
+ *** NOTE ***                            CP =       3.141   TIME= 23:52:37
  Force-distributed-surface identified by real constant set 15 and        
  contact element type 15 has been set up.  The pilot node 28364 is used  
  to apply the force.  Internal MPC will be built.                        
@@ -849,19 +849,19 @@
  ****************************************
   
 
- *** WARNING ***                         CP =       3.562   TIME= 23:59:07
+ *** WARNING ***                         CP =       3.141   TIME= 23:52:37
  Overconstraint may occur for Lagrange multiplier or MPC based contact   
  algorithm.                                                              
  The reasons for possible overconstraint are:                            
 
- *** WARNING ***                         CP =       3.562   TIME= 23:59:07
+ *** WARNING ***                         CP =       3.141   TIME= 23:52:37
  Certain contact elements (for example 26542 & 25453) overlap with       
  other.                                                                  
  ****************************************
   
   
 
- *** NOTE ***                            CP =       3.719   TIME= 23:59:07
+ *** NOTE ***                            CP =       3.297   TIME= 23:52:37
  Internal nodes from 28365 to 28365 are created.                         
  1 internal nodes are used for handling degrees of freedom on pilot      
  nodes of rigid target surfaces.                                         
@@ -910,7 +910,7 @@
  constant set 10 overlap with other MPC/Lagrange based elements          
  (e.g.26529) in real constant set 14 which can cause overconstraint.     
 
- *** NOTE ***                            CP =       5.469   TIME= 23:59:08
+ *** NOTE ***                            CP =       4.891   TIME= 23:52:37
  Symmetric Deformable- deformable contact pair identified by real        
  constant set 7 and contact element type 7 has been set up.  The         
  companion pair has real constant set ID 8.  Both pairs should have the  
@@ -920,7 +920,7 @@
  Auto surface constraint is built
  Contact algorithm: MPC based approach
 
- *** NOTE ***                            CP =       5.469   TIME= 23:59:08
+ *** NOTE ***                            CP =       4.891   TIME= 23:52:37
  Contact related postprocess items (ETABLE, pressure ...) are not        
  available.                                                              
  Contact detection at: nodal point (normal to target surface)
@@ -934,7 +934,7 @@
  Initial penetration/gap is excluded.
  Bonded contact (always) is defined.
 
- *** NOTE ***                            CP =       5.469   TIME= 23:59:08
+ *** NOTE ***                            CP =       4.891   TIME= 23:52:37
  Min.  Initial gap 8.764283783E-05 was detected between contact element  
  25177 and target element 25279.                                         
  Contact is detected due to initial settings.                            
@@ -944,7 +944,7 @@
  ****************************************
   
 
- *** NOTE ***                            CP =       5.469   TIME= 23:59:08
+ *** NOTE ***                            CP =       4.891   TIME= 23:52:37
  Symmetric Deformable- deformable contact pair identified by real        
  constant set 8 and contact element type 7 has been set up.  The         
  companion pair has real constant set ID 7.  Both pairs should have the  
@@ -954,7 +954,7 @@
  Auto surface constraint is built
  Contact algorithm: MPC based approach
 
- *** NOTE ***                            CP =       5.469   TIME= 23:59:08
+ *** NOTE ***                            CP =       4.891   TIME= 23:52:37
  Contact related postprocess items (ETABLE, pressure ...) are not        
  available.                                                              
  Contact detection at: nodal point (normal to target surface)
@@ -968,7 +968,7 @@
  Initial penetration/gap is excluded.
  Bonded contact (always) is defined.
 
- *** NOTE ***                            CP =       5.469   TIME= 23:59:08
+ *** NOTE ***                            CP =       4.891   TIME= 23:52:37
  Min.  Initial gap 9.999930688E-05 was detected between contact element  
  25212 and target element 25034.                                         
  Contact is detected due to initial settings.                            
@@ -978,7 +978,7 @@
  ****************************************
   
 
- *** NOTE ***                            CP =       5.469   TIME= 23:59:08
+ *** NOTE ***                            CP =       4.891   TIME= 23:52:37
  Symmetric Deformable- deformable contact pair identified by real        
  constant set 9 and contact element type 9 has been set up.  The         
  companion pair has real constant set ID 10.  Both pairs should have     
@@ -989,7 +989,7 @@
  Distributed constraint is built
  Contact algorithm: MPC based approach
 
- *** NOTE ***                            CP =       5.469   TIME= 23:59:08
+ *** NOTE ***                            CP =       4.891   TIME= 23:52:37
  Contact related postprocess items (ETABLE, pressure ...) are not        
  available.                                                              
  Contact detection at: nodal point (normal to target surface)
@@ -1010,7 +1010,7 @@
  Initial penetration/gap is excluded.
  Bonded contact (always) is defined.
 
- *** NOTE ***                            CP =       5.469   TIME= 23:59:08
+ *** NOTE ***                            CP =       4.891   TIME= 23:52:37
  Max.  Initial penetration 3.240097365E-13 was detected between contact  
  element 25372 and target element 25481.                                 
   
@@ -1019,7 +1019,7 @@
  ****************************************
   
 
- *** NOTE ***                            CP =       5.469   TIME= 23:59:08
+ *** NOTE ***                            CP =       4.891   TIME= 23:52:37
  Symmetric Deformable- deformable contact pair identified by real        
  constant set 10 and contact element type 9 has been set up.  The        
  companion pair has real constant set ID 9.  Both pairs should have the  
@@ -1030,7 +1030,7 @@
  Distributed constraint is built
  Contact algorithm: MPC based approach
 
- *** NOTE ***                            CP =       5.469   TIME= 23:59:08
+ *** NOTE ***                            CP =       4.891   TIME= 23:52:37
  Contact related postprocess items (ETABLE, pressure ...) are not        
  available.                                                              
  Contact detection at: nodal point (normal to target surface)
@@ -1053,7 +1053,7 @@
  Initial penetration/gap is excluded.
  Bonded contact (always) is defined.
 
- *** NOTE ***                            CP =       5.469   TIME= 23:59:08
+ *** NOTE ***                            CP =       4.891   TIME= 23:52:37
  Max.  Initial penetration 5.970624359E-17 was detected between contact  
  element 25408 and target element 25344.                                 
   
@@ -1062,7 +1062,7 @@
  ****************************************
   
 
- *** NOTE ***                            CP =       5.469   TIME= 23:59:08
+ *** NOTE ***                            CP =       4.891   TIME= 23:52:37
  Symmetric Deformable- deformable contact pair identified by real        
  constant set 13 and contact element type 13 has been set up.  The       
  companion pair has real constant set ID 14.  Both pairs should have     
@@ -1073,7 +1073,7 @@
  Distributed constraint is built
  Contact algorithm: MPC based approach
 
- *** NOTE ***                            CP =       5.469   TIME= 23:59:08
+ *** NOTE ***                            CP =       4.891   TIME= 23:52:37
  Contact related postprocess items (ETABLE, pressure ...) are not        
  available.                                                              
  Contact detection at: nodal point (normal to target surface)
@@ -1094,7 +1094,7 @@
  Initial penetration/gap is excluded.
  Bonded contact (always) is defined.
 
- *** NOTE ***                            CP =       5.469   TIME= 23:59:08
+ *** NOTE ***                            CP =       4.891   TIME= 23:52:37
  Max.  Initial penetration 2.257911732E-17 was detected between contact  
  element 26470 and target element 26610.                                 
   
@@ -1106,7 +1106,7 @@
  ****************************************
   
 
- *** NOTE ***                            CP =       5.484   TIME= 23:59:08
+ *** NOTE ***                            CP =       4.891   TIME= 23:52:37
  Symmetric Deformable- deformable contact pair identified by real        
  constant set 14 and contact element type 13 has been set up.  The       
  companion pair has real constant set ID 13.  Both pairs should have     
@@ -1117,7 +1117,7 @@
  Distributed constraint is built
  Contact algorithm: MPC based approach
 
- *** NOTE ***                            CP =       5.484   TIME= 23:59:08
+ *** NOTE ***                            CP =       4.891   TIME= 23:52:37
  Contact related postprocess items (ETABLE, pressure ...) are not        
  available.                                                              
  Contact detection at: nodal point (normal to target surface)
@@ -1140,7 +1140,7 @@
  Initial penetration/gap is excluded.
  Bonded contact (always) is defined.
 
- *** NOTE ***                            CP =       5.484   TIME= 23:59:08
+ *** NOTE ***                            CP =       4.891   TIME= 23:52:37
  Max.  Initial penetration 1.590149423E-17 was detected between contact  
  element 26515 and target element 26434.                                 
   
@@ -1152,7 +1152,7 @@
   TO BE, NEQIT = 25, BY SOLUTION CONTROL LOGIC.                          
 
 
- *** WARNING ***                         CP =       6.062   TIME= 23:59:09
+ *** WARNING ***                         CP =       5.406   TIME= 23:52:38
  Multiple constraints have been applied on degree of freedom 1 of        
  contact node 28037.  The program will remove certain internal MPCs.     
  Please check the model carefully.                                       
@@ -1177,13 +1177,13 @@
  *************************************************
   SUMMARY FOR CONTACT PAIR IDENTIFIED BY REAL CONSTANT SET           8
 
- *** NOTE ***                            CP =       6.641   TIME= 23:59:09
+ *** NOTE ***                            CP =       5.922   TIME= 23:52:39
  Contact pair is inactive.                                               
   
  *************************************************
   SUMMARY FOR CONTACT PAIR IDENTIFIED BY REAL CONSTANT SET           9
 
- *** NOTE ***                            CP =       6.641   TIME= 23:59:09
+ *** NOTE ***                            CP =       5.922   TIME= 23:52:39
  Contact pair is inactive.                                               
   
  *************************************************
@@ -1206,7 +1206,7 @@
  *************************************************
   SUMMARY FOR CONTACT PAIR IDENTIFIED BY REAL CONSTANT SET          13
 
- *** NOTE ***                            CP =       6.641   TIME= 23:59:09
+ *** NOTE ***                            CP =       5.922   TIME= 23:52:39
  Contact pair is inactive.                                               
   
  *************************************************
@@ -1232,24 +1232,24 @@
 
    TOTAL RIGID BODY MASS MATRIX ABOUT ORIGIN
                Translational mass               |   Coupled translational/rotational mass
-         56.433        0.0000        0.0000     |     0.0000        10.365        11.737    
-         0.0000        56.433        0.0000     |    -10.365        0.0000        3.3458    
-         0.0000        0.0000        56.433     |    -11.737       -3.3458        0.0000    
+         56.379        0.0000        0.0000     |     0.0000        10.355        11.726    
+         0.0000        56.379        0.0000     |    -10.355        0.0000        3.3404    
+         0.0000        0.0000        56.379     |    -11.726       -3.3404        0.0000    
      ------------------------------------------ | ------------------------------------------
                                                 |         Rotational mass (inertia)
-                                                |     4.8464       0.69588      -0.61453    
-                                                |    0.69588        3.4266        2.1558    
-                                                |   -0.61453        2.1558        3.9639    
+                                                |     4.8413       0.69476      -0.61354    
+                                                |    0.69476        3.4231        2.1537    
+                                                |   -0.61354        2.1537        3.9599    
 
-   TOTAL MASS =  56.433    
+   TOTAL MASS =  56.379    
      The mass principal axes coincide with the global Cartesian axes
 
-   CENTER OF MASS (X,Y,Z)=   0.59287E-01  -0.20798       0.18367    
+   CENTER OF MASS (X,Y,Z)=   0.59250E-01  -0.20798       0.18367    
 
    TOTAL INERTIA ABOUT CENTER OF MASS
-        0.50146       0.12040E-04  -0.16733E-06
-        0.12040E-04    1.3244       0.21939E-05
-       -0.16733E-06   0.21939E-05    1.3244    
+        0.50056       0.12016E-04  -0.16045E-06
+        0.12016E-04    1.3232       0.21947E-05
+       -0.16045E-06   0.21947E-05    1.3232    
      The inertia principal axes coincide with the global Cartesian axes
 
 
@@ -1257,26 +1257,26 @@
 
   TYPE      MASS
      1   25.0598    
-     2   28.6697    
+     2   28.6149    
      3   2.55439    
      4  0.149551    
 
  Range of element maximum matrix coefficients in global coordinates
- Maximum = 1.787504006E+11 at element 11245.                             
- Minimum = 635218525 at element 4419.                                    
+ Maximum = 1.82150236E+11 at element 11245.                              
+ Minimum = 648802769 at element 4419.                                    
 
    *** ELEMENT MATRIX FORMULATION TIMES
      TYPE    NUMBER   ENAME      TOTAL CP  AVE CP
 
-        1      1954  SOLID187      0.203   0.000104
-        2     11820  SOLID187      0.672   0.000057
+        1      1954  SOLID187      0.109   0.000056
+        2     11820  SOLID187      0.609   0.000052
         3       317  SOLID187      0.047   0.000148
-        4        64  SOLID186      0.016   0.000244
-        5      1048  CONTA174      0.078   0.000075
-        6      1048  TARGE170      0.000   0.000000
+        4        64  SOLID186      0.000   0.000000
+        5      1048  CONTA174      0.062   0.000060
+        6      1048  TARGE170      0.016   0.000015
         7       162  CONTA174      0.031   0.000193
         8       162  TARGE170      0.000   0.000000
-        9       100  CONTA174      0.031   0.000313
+        9       100  CONTA174      0.016   0.000156
        10       100  TARGE170      0.000   0.000000
        11       435  CONTA174      0.031   0.000072
        12       435  TARGE170      0.000   0.000000
@@ -1284,7 +1284,7 @@
        14       108  TARGE170      0.000   0.000000
        15      1520  CONTA174      0.000   0.000000
        16         1  TARGE170      0.000   0.000000
- Time at end of element matrix formulation CP = 6.640625.                
+ Time at end of element matrix formulation CP = 5.9375.                  
 
  ALL CURRENT MAPDL DATA WRITTEN TO FILE NAME= file.rdb
   FOR POSSIBLE RESUME FROM THIS POINT
@@ -1299,7 +1299,7 @@
   Equation solver memory allocated                     =    79.309 MB
   Equation solver memory required for in-core mode     =    76.386 MB
   Equation solver memory required for out-of-core mode =    39.003 MB
-  Total (solver and non-solver) memory allocated       =   719.626 MB
+  Total (solver and non-solver) memory allocated       =   717.798 MB
 
 
   Total memory summed across all MPI ranks on this machines
@@ -1307,42 +1307,42 @@
   Equation solver memory allocated                     =   419.266 MB
   Equation solver memory required for in-core mode     =   402.452 MB
   Equation solver memory required for out-of-core mode =   185.758 MB
-  Total (solver and non-solver) memory allocated       =  1830.731 MB
+  Total (solver and non-solver) memory allocated       =  1822.250 MB
 
- *** NOTE ***                            CP =       7.266   TIME= 23:59:10
+ *** NOTE ***                            CP =       6.578   TIME= 23:52:39
  The Distributed Sparse Matrix Solver is currently running in the        
  in-core memory mode.  This memory mode uses the most amount of memory   
  in order to avoid using the hard drive as much as possible, which most  
  often results in the fastest solution time.  This mode is recommended   
  if enough physical memory is present to accommodate all of the solver   
  data.                                                                   
- curEqn=  10506  totEqn=  10506 Job CP sec=      7.781
-      Factor Done= 100% Factor Wall sec=      0.386 rate=      11.3 GFlops
- Distributed sparse solver maximum pivot= 2.097225355E+11 at node 12541  
+ curEqn=  10506  totEqn=  10506 Job CP sec=      7.078
+      Factor Done= 100% Factor Wall sec=      0.375 rate=      11.7 GFlops
+ Distributed sparse solver maximum pivot= 2.133158789E+11 at node 12541  
  UY.                                                                     
- Distributed sparse solver minimum pivot= 6496772.72 at node 4643 UY.    
- Distributed sparse solver minimum pivot in absolute value= 6496772.72   
+ Distributed sparse solver minimum pivot= 6531591.67 at node 4643 UY.    
+ Distributed sparse solver minimum pivot in absolute value= 6531591.67   
  at node 4643 UY.                                                        
-     DISP CONVERGENCE VALUE   =  0.1222E-02  CRITERION=  0.6112E-04
-    EQUIL ITER   1 COMPLETED.  NEW TRIANG MATRIX.  MAX DOF INC= -0.2849E-02
-     DISP CONVERGENCE VALUE   =  0.1222E-02  CRITERION=  0.6112E-04
-     LINE SEARCH PARAMETER =   1.000     SCALED MAX DOF INC = -0.2849E-02
-     FORCE CONVERGENCE VALUE  =  0.3091E+05  CRITERION=   180.3    
-    EQUIL ITER   2 COMPLETED.  NEW TRIANG MATRIX.  MAX DOF INC= -0.1231E-03
-     DISP CONVERGENCE VALUE   =  0.4969E-04  CRITERION=  0.6358E-04 <<< CONVERGED
-     LINE SEARCH PARAMETER =   1.000     SCALED MAX DOF INC = -0.1231E-03
-     FORCE CONVERGENCE VALUE  =  0.4648E-05  CRITERION=   180.7     <<< CONVERGED
+     DISP CONVERGENCE VALUE   =  0.1215E-02  CRITERION=  0.6077E-04
+    EQUIL ITER   1 COMPLETED.  NEW TRIANG MATRIX.  MAX DOF INC= -0.2828E-02
+     DISP CONVERGENCE VALUE   =  0.1215E-02  CRITERION=  0.6077E-04
+     LINE SEARCH PARAMETER =   1.000     SCALED MAX DOF INC = -0.2828E-02
+     FORCE CONVERGENCE VALUE  =  0.3092E+05  CRITERION=   180.3    
+    EQUIL ITER   2 COMPLETED.  NEW TRIANG MATRIX.  MAX DOF INC= -0.1229E-03
+     DISP CONVERGENCE VALUE   =  0.4959E-04  CRITERION=  0.6322E-04 <<< CONVERGED
+     LINE SEARCH PARAMETER =   1.000     SCALED MAX DOF INC = -0.1229E-03
+     FORCE CONVERGENCE VALUE  =  0.4658E-05  CRITERION=   180.7     <<< CONVERGED
     >>> SOLUTION CONVERGED AFTER EQUILIBRIUM ITERATION   2
 
    *** ELEMENT RESULT CALCULATION TIMES
      TYPE    NUMBER   ENAME      TOTAL CP  AVE CP
 
-        1      1954  SOLID187      0.062   0.000032
-        2     11820  SOLID187      0.750   0.000063
-        3       317  SOLID187      0.031   0.000099
-        4        64  SOLID186      0.000   0.000000
-        5      1048  CONTA174      0.016   0.000015
-        7       162  CONTA174      0.016   0.000096
+        1      1954  SOLID187      0.141   0.000072
+        2     11820  SOLID187      0.594   0.000050
+        3       317  SOLID187      0.016   0.000049
+        4        64  SOLID186      0.031   0.000488
+        5      1048  CONTA174      0.000   0.000000
+        7       162  CONTA174      0.000   0.000000
         9       100  CONTA174      0.000   0.000000
        11       435  CONTA174      0.016   0.000036
        13       108  CONTA174      0.000   0.000000
@@ -1351,11 +1351,11 @@
    *** NODAL LOAD CALCULATION TIMES
      TYPE    NUMBER   ENAME      TOTAL CP  AVE CP
 
-        1      1954  SOLID187      0.062   0.000032
-        2     11820  SOLID187      0.016   0.000001
-        3       317  SOLID187      0.000   0.000000
+        1      1954  SOLID187      0.000   0.000000
+        2     11820  SOLID187      0.109   0.000009
+        3       317  SOLID187      0.016   0.000049
         4        64  SOLID186      0.000   0.000000
-        5      1048  CONTA174      0.031   0.000030
+        5      1048  CONTA174      0.000   0.000000
         7       162  CONTA174      0.000   0.000000
         9       100  CONTA174      0.000   0.000000
        11       435  CONTA174      0.000   0.000000
@@ -1365,37 +1365,52 @@
  *** TIME =  0.200000         TIME INC =  0.200000    
  *** AUTO STEP TIME:  NEXT TIME INC = 0.20000      UNCHANGED
 
-     FORCE CONVERGENCE VALUE  =   954.8      CRITERION=   361.3    
-     DISP CONVERGENCE VALUE   =  0.1610E-05  CRITERION=  0.6358E-04 <<< CONVERGED
-    EQUIL ITER   1 COMPLETED.  NEW TRIANG MATRIX.  MAX DOF INC=  0.2238E-05
-     DISP CONVERGENCE VALUE   =  0.1610E-05  CRITERION=  0.6358E-04 <<< CONVERGED
-     LINE SEARCH PARAMETER =   1.000     SCALED MAX DOF INC =  0.2238E-05
-     FORCE CONVERGENCE VALUE  =   5.321      CRITERION=   361.3     <<< CONVERGED
+     FORCE CONVERGENCE VALUE  =   945.5      CRITERION=   361.3    
+     DISP CONVERGENCE VALUE   =  0.1593E-05  CRITERION=  0.6322E-04 <<< CONVERGED
+    EQUIL ITER   1 COMPLETED.  NEW TRIANG MATRIX.  MAX DOF INC=  0.2208E-05
+     DISP CONVERGENCE VALUE   =  0.1593E-05  CRITERION=  0.6322E-04 <<< CONVERGED
+     LINE SEARCH PARAMETER =   1.000     SCALED MAX DOF INC =  0.2208E-05
+     FORCE CONVERGENCE VALUE  =   6.209      CRITERION=   361.3     <<< CONVERGED
     >>> SOLUTION CONVERGED AFTER EQUILIBRIUM ITERATION   1
  *** LOAD STEP     1   SUBSTEP     2  COMPLETED.    CUM ITER =      3
  *** TIME =  0.400000         TIME INC =  0.200000    
+ *** MAX PLASTIC STRAIN STEP = 0.2094E-05   CRITERION = 0.1500    
  *** AUTO TIME STEP:  NEXT TIME INC = 0.30000      INCREASED (FACTOR = 1.5000)
 
-     FORCE CONVERGENCE VALUE  =   7432.      CRITERION=   632.4    
-     DISP CONVERGENCE VALUE   =  0.1569E-04  CRITERION=  0.9522E-04 <<< CONVERGED
-    EQUIL ITER   1 COMPLETED.  NEW TRIANG MATRIX.  MAX DOF INC=  0.2636E-04
-     DISP CONVERGENCE VALUE   =  0.1569E-04  CRITERION=  0.9522E-04 <<< CONVERGED
-     LINE SEARCH PARAMETER =   1.000     SCALED MAX DOF INC =  0.2636E-04
-     FORCE CONVERGENCE VALUE  =   59.69      CRITERION=   632.4     <<< CONVERGED
-    >>> SOLUTION CONVERGED AFTER EQUILIBRIUM ITERATION   1
- *** LOAD STEP     1   SUBSTEP     3  COMPLETED.    CUM ITER =      4
+     FORCE CONVERGENCE VALUE  =  0.8971E+05  CRITERION=   632.4    
+     DISP CONVERGENCE VALUE   =  0.2770E-03  CRITERION=  0.1053E-03
+    EQUIL ITER   1 COMPLETED.  NEW TRIANG MATRIX.  MAX DOF INC= -0.4149E-03
+     DISP CONVERGENCE VALUE   =  0.2770E-03  CRITERION=  0.1053E-03
+     LINE SEARCH PARAMETER =   1.000     SCALED MAX DOF INC = -0.4149E-03
+     FORCE CONVERGENCE VALUE  =   8965.      CRITERION=   632.4    
+    EQUIL ITER   2 COMPLETED.  NEW TRIANG MATRIX.  MAX DOF INC= -0.4752E-04
+     DISP CONVERGENCE VALUE   =  0.3135E-04  CRITERION=  0.1068E-03 <<< CONVERGED
+     LINE SEARCH PARAMETER =   1.000     SCALED MAX DOF INC = -0.4752E-04
+     FORCE CONVERGENCE VALUE  =   309.6      CRITERION=   632.4     <<< CONVERGED
+    >>> SOLUTION CONVERGED AFTER EQUILIBRIUM ITERATION   2
+ *** LOAD STEP     1   SUBSTEP     3  COMPLETED.    CUM ITER =      5
  *** TIME =  0.700000         TIME INC =  0.300000    
+ *** MAX PLASTIC STRAIN STEP = 0.3127E-02   CRITERION = 0.1500    
  *** AUTO STEP TIME:  NEXT TIME INC = 0.30000      UNCHANGED
 
-     FORCE CONVERGENCE VALUE  =   8120.      CRITERION=   903.4    
-     DISP CONVERGENCE VALUE   =  0.1194E-04  CRITERION=  0.9522E-04 <<< CONVERGED
-    EQUIL ITER   1 COMPLETED.  NEW TRIANG MATRIX.  MAX DOF INC=  0.3201E-04
-     DISP CONVERGENCE VALUE   =  0.1194E-04  CRITERION=  0.9522E-04 <<< CONVERGED
-     LINE SEARCH PARAMETER =   1.000     SCALED MAX DOF INC =  0.3201E-04
-     FORCE CONVERGENCE VALUE  =   92.58      CRITERION=   903.4     <<< CONVERGED
-    >>> SOLUTION CONVERGED AFTER EQUILIBRIUM ITERATION   1
- *** LOAD STEP     1   SUBSTEP     4  COMPLETED.    CUM ITER =      5
+     FORCE CONVERGENCE VALUE  =  0.1833E+06  CRITERION=   903.4    
+     DISP CONVERGENCE VALUE   =  0.1368E-02  CRITERION=  0.1752E-03
+    EQUIL ITER   1 COMPLETED.  NEW TRIANG MATRIX.  MAX DOF INC= -0.2609E-02
+     DISP CONVERGENCE VALUE   =  0.1368E-02  CRITERION=  0.1752E-03
+     LINE SEARCH PARAMETER =   1.000     SCALED MAX DOF INC = -0.2609E-02
+     FORCE CONVERGENCE VALUE  =  0.3581E+05  CRITERION=   903.4    
+    EQUIL ITER   2 COMPLETED.  NEW TRIANG MATRIX.  MAX DOF INC= -0.4200E-03
+     DISP CONVERGENCE VALUE   =  0.1782E-03  CRITERION=  0.1840E-03 <<< CONVERGED
+     LINE SEARCH PARAMETER =   1.000     SCALED MAX DOF INC = -0.4200E-03
+     FORCE CONVERGENCE VALUE  =   2255.      CRITERION=   903.4    
+    EQUIL ITER   3 COMPLETED.  NEW TRIANG MATRIX.  MAX DOF INC= -0.1415E-04
+     DISP CONVERGENCE VALUE   =  0.6478E-05  CRITERION=  0.1843E-03 <<< CONVERGED
+     LINE SEARCH PARAMETER =   1.000     SCALED MAX DOF INC = -0.1415E-04
+     FORCE CONVERGENCE VALUE  =   90.26      CRITERION=   903.4     <<< CONVERGED
+    >>> SOLUTION CONVERGED AFTER EQUILIBRIUM ITERATION   3
+ *** LOAD STEP     1   SUBSTEP     4  COMPLETED.    CUM ITER =      8
  *** TIME =   1.00000         TIME INC =  0.300000    
+ *** MAX PLASTIC STRAIN STEP = 0.1033E-01   CRITERION = 0.1500    
 
 
  *** MAPDL BINARY FILE STATISTICS
@@ -1409,20 +1424,20 @@
  ****************************************************
  *************** FINISHED SOLVE FOR LS 1 *************
 
- *GET  _WALLASOL  FROM  ACTI  ITEM=TIME WALL  VALUE=  23.9888889    
+ *GET  _WALLASOL  FROM  ACTI  ITEM=TIME WALL  VALUE=  23.8813889    
 
  PRINTOUT RESUMED BY /GOP
 
  FINISH SOLUTION PROCESSING
 
 
- ***** ROUTINE COMPLETED *****  CP =        18.062
+ ***** ROUTINE COMPLETED *****  CP =        20.656
 
 
 
  *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2024 R2          24.2     ***
  Ansys Mechanical Enterprise                       
- 20230322  VERSION=WINDOWS x64   23:59:21  DEC 22, 2026 CP=     18.078
+ 20230322  VERSION=WINDOWS x64   23:52:53  DEC 22, 2026 CP=     20.688
 
  --____                                                                        
 
@@ -1430,7 +1445,7 @@
 
           ***** MAPDL RESULTS INTERPRETATION (POST1) *****
 
- *** NOTE ***                            CP =      18.078   TIME= 23:59:21
+ *** NOTE ***                            CP =      20.688   TIME= 23:52:53
  Reading results into the database (SET command) will update the current 
  displacement and force boundary conditions in the database with the     
  values from the results file for that load set.  Note that any          
@@ -1448,25 +1463,25 @@
  EXIT THE MAPDL POST1 DATABASE PROCESSOR
 
 
- ***** ROUTINE COMPLETED *****  CP =        18.078
+ ***** ROUTINE COMPLETED *****  CP =        20.688
 
 
 
  PRINTOUT RESUMED BY /GOP
 
- *GET  _WALLDONE  FROM  ACTI  ITEM=TIME WALL  VALUE=  23.9891667    
+ *GET  _WALLDONE  FROM  ACTI  ITEM=TIME WALL  VALUE=  23.8813889    
 
  PARAMETER _PREPTIME =     0.000000000    
 
- PARAMETER _SOLVTIME =     14.00000000    
+ PARAMETER _SOLVTIME =     17.00000000    
 
- PARAMETER _POSTTIME =     1.000000000    
+ PARAMETER _POSTTIME =     0.000000000    
 
- PARAMETER _TOTALTIM =     15.00000000    
+ PARAMETER _TOTALTIM =     17.00000000    
 
  *GET  _DLBRATIO  FROM  ACTI  ITEM=SOLU DLBR  VALUE=  1.18699187    
 
- *GET  _COMBTIME  FROM  ACTI  ITEM=SOLU COMB  VALUE= 0.159393500    
+ *GET  _COMBTIME  FROM  ACTI  ITEM=SOLU COMB  VALUE= 0.190673800    
 
  *GET  _SSMODE   FROM  ACTI  ITEM=SOLU SSMM  VALUE=  2.00000000    
 
@@ -1483,7 +1498,7 @@
  --- Total number of nodes = 28364
  --- Total number of elements = 19382
  --- Element load balance ratio = 1.18699187
- --- Time to combine distributed files = 0.1593935
+ --- Time to combine distributed files = 0.1906738
  --- Sparse memory mode = 2
  --- Number of DOF = 83346
 
@@ -1496,7 +1511,7 @@
 +--------------------- M A P D L   S T A T I S T I C S ------------------------+
 
 Release: 2024 R2            Build: 24.2       Update: UP20240603   Platform: WINDOWS x64 
-Date Run: 12/22/2026   Time: 23:59     Process ID: 46084
+Date Run: 12/22/2026   Time: 23:52     Process ID: 41304
 Operating System: Windows 11  (Build: 26300)
 
 Processor Model: AMD Ryzen 7 7840HS with Radeon 780M Graphics
@@ -1522,40 +1537,40 @@ Input File: dummy.dat
 
   Core                Machine Name   Working Directory
  -----------------------------------------------------
-     0                  Dukis-XX14   D:\MAIN\Mechanical_Strength_Project\ANSYS\v3_candidate_A_stronger_wheel_Mech_Files\StaticStructural
-     1                  Dukis-XX14   D:\MAIN\Mechanical_Strength_Project\ANSYS\v3_candidate_A_stronger_wheel_Mech_Files\StaticStructural
-     2                  Dukis-XX14   D:\MAIN\Mechanical_Strength_Project\ANSYS\v3_candidate_A_stronger_wheel_Mech_Files\StaticStructural
-     3                  Dukis-XX14   D:\MAIN\Mechanical_Strength_Project\ANSYS\v3_candidate_A_stronger_wheel_Mech_Files\StaticStructural
+     0                  Dukis-XX14   D:\MAIN\Mechanical_Strength_Project\ANSYS\v3_path_test_Mech_Files\StaticStructural
+     1                  Dukis-XX14   D:\MAIN\Mechanical_Strength_Project\ANSYS\v3_path_test_Mech_Files\StaticStructural
+     2                  Dukis-XX14   D:\MAIN\Mechanical_Strength_Project\ANSYS\v3_path_test_Mech_Files\StaticStructural
+     3                  Dukis-XX14   D:\MAIN\Mechanical_Strength_Project\ANSYS\v3_path_test_Mech_Files\StaticStructural
  
-Latency time from master to core     1 =    7.788 microseconds
-Latency time from master to core     2 =    7.878 microseconds
-Latency time from master to core     3 =    8.237 microseconds
+Latency time from master to core     1 =    7.702 microseconds
+Latency time from master to core     2 =    7.127 microseconds
+Latency time from master to core     3 =    7.175 microseconds
  
-Communication speed from master to core     1 =  9006.57 MB/sec
-Communication speed from master to core     2 = 10832.04 MB/sec
-Communication speed from master to core     3 = 11731.93 MB/sec
+Communication speed from master to core     1 =  8789.76 MB/sec
+Communication speed from master to core     2 = 10304.50 MB/sec
+Communication speed from master to core     3 =  9210.75 MB/sec
 
-Total CPU time for main thread                    :       14.6 seconds
-Total CPU time summed for all threads             :       18.9 seconds
+Total CPU time for main thread                    :       17.6 seconds
+Total CPU time summed for all threads             :       21.5 seconds
 
-Elapsed time spent obtaining a license            :        0.6 seconds
+Elapsed time spent obtaining a license            :        0.5 seconds
 Elapsed time spent pre-processing model (/PREP7)  :        0.2 seconds
-Elapsed time spent solution - preprocessing       :        1.1 seconds
-Elapsed time spent computing solution             :       12.4 seconds
+Elapsed time spent solution - preprocessing       :        1.0 seconds
+Elapsed time spent computing solution             :       15.5 seconds
 Elapsed time spent solution - postprocessing      :        0.2 seconds
 Elapsed time spent post-processing model (/POST1) :        0.0 seconds
  
 Equation solver used                              :            Sparse (symmetric)
-Equation solver computational rate                :       48.6 Gflops
-Equation solver effective I/O rate                :       18.1 GB/sec
+Equation solver computational rate                :       61.4 Gflops
+Equation solver effective I/O rate                :       19.6 GB/sec
 
-Sum of disk space used on all processes           :      245.0 MB
+Sum of disk space used on all processes           :      245.6 MB
 
 Sum of memory used on all processes               :      765.0 MB
 Sum of memory allocated on all processes          :     3257.0 MB
 Physical memory available                         :         28 GB
-Total amount of I/O written to disk               :        1.0 GB
-Total amount of I/O read from disk                :        2.8 GB
+Total amount of I/O written to disk               :        1.2 GB
+Total amount of I/O read from disk                :        3.9 GB
 
 +------------------ E N D   M A P D L   S T A T I S T I C S -------------------+
 
@@ -1577,7 +1592,7 @@ Total amount of I/O read from disk                :        2.8 GB
  |                                                                             |
  |-----------------------------------------------------------------------------|
  |                                                                             |
- |        CP Time      (sec) =         18.859       Time  =  23:59:22          |
- |        Elapsed Time (sec) =         18.000       Date  =  12/22/2026        |
+ |        CP Time      (sec) =         21.531       Time  =  23:52:54          |
+ |        Elapsed Time (sec) =         20.000       Date  =  12/22/2026        |
  |                                                                             |
  *-----------------------------------------------------------------------------*

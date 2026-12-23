@@ -1,0 +1,81 @@
+{
+  "macro": "D:\\MAIN\\Mechanical_Strength_Project\\ANSYS\\Round1_Fatigue\\User_Input\\Step3_APDL\\v3_candidateA_random_psd.mac",
+  "pilot_node": 28364,
+  "seed": 202621040214,
+  "modal_modes": 20,
+  "damping_ratio": 0.02,
+  "input_frequency_count": 1925,
+  "f_min_Hz": 1.11111111,
+  "f_max_Hz": 2138.88889,
+  "channels": {
+    "Fx": {
+      "table": 1,
+      "dof": "FX",
+      "direction": -1.0,
+      "rows": 1925,
+      "f_min": 1.11111111,
+      "f_max": 2138.88889,
+      "integral": 209061138.21904445,
+      "source": "D:\\MAIN\\Mechanical_Strength_Project\\ANSYS\\Round1_Fatigue\\User_Input\\Step2_Random_PSD\\output\\Fx_PSD_for_ANSYS.csv"
+    },
+    "Fy": {
+      "table": 2,
+      "dof": "FY",
+      "direction": 1.0,
+      "rows": 1925,
+      "f_min": 1.11111111,
+      "f_max": 2138.88889,
+      "integral": 520142398.2283737,
+      "source": "D:\\MAIN\\Mechanical_Strength_Project\\ANSYS\\Round1_Fatigue\\User_Input\\Step2_Random_PSD\\output\\Fy_PSD_for_ANSYS.csv"
+    },
+    "Mx": {
+      "table": 3,
+      "dof": "MX",
+      "direction": 1.0,
+      "rows": 1925,
+      "f_min": 1.11111111,
+      "f_max": 2138.88889,
+      "integral": 10673.439283215554,
+      "source": "D:\\MAIN\\Mechanical_Strength_Project\\ANSYS\\Round1_Fatigue\\User_Input\\Step2_Random_PSD\\output\\Mx_PSD_for_ANSYS.csv"
+    }
+  },
+  "roundtrip_check": [
+    {
+      "channel": "Fx",
+      "max_relative_frequency_roundtrip": 0.0,
+      "max_relative_psd_roundtrip": 0.0
+    },
+    {
+      "channel": "Fy",
+      "max_relative_frequency_roundtrip": 0.0,
+      "max_relative_psd_roundtrip": 0.0
+    },
+    {
+      "channel": "Mx",
+      "max_relative_frequency_roundtrip": 0.0,
+      "max_relative_psd_roundtrip": 0.0
+    }
+  ],
+  "line_count": 1690,
+  "sha256": "5485ae71eb0b0934ee00c375b5e72f8847ef4e6aa956ecbd50363ebf46981083",
+  "status": "v2 prepared after first user solve attempt failed; must be re-imported in GUI and retried; not yet solver-validated",
+  "version": "v2_after_user_attempt1",
+  "attempt1_diagnosis": {
+    "user_error": "SOLVER module internal error / generic error",
+    "log": "file0.err and solve.out saved under Attempt_Logs/attempt1_20261223_1024",
+    "pilot_node_resolved": true,
+    "pilot_dof_set": [
+      "UX",
+      "UY",
+      "UZ",
+      "ROTX",
+      "ROTY",
+      "ROTZ"
+    ],
+    "PFACT_table1_nonzero": true,
+    "PFACT_table2_nonzero": true,
+    "PFACT_table3_nonzero": true,
+    "root_cause": "macro zeroed all F load directions before SOLVE; and own SOLVE+FINISH interfered with Mechanical wrapper",
+    "fix": "leave all three F unit excitations active for external SOLVE; remove macro SOLVE/FINISH"
+  }
+}

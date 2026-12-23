@@ -1,0 +1,66 @@
+{
+  "note": "Self-contained step-2 data preparation. No AI result file is read; not an FEA result.",
+  "seed": 202621040214,
+  "pulses_per_lap": 1000,
+  "event_interval_s": 0.09,
+  "duration_s": 90.0,
+  "sample_rate_Hz": 4277.777777777778,
+  "samples_per_channel": 385000,
+  "pulse_envelope": "sin^2(pi*u), u=0..1; zero at both endpoints",
+  "psd": {
+    "method": "Welch one-sided density",
+    "window": "Hann",
+    "nperseg": 3850,
+    "noverlap": 1925,
+    "df_Hz": 1.1111111111111112,
+    "fmax_Hz": 2138.888888888889,
+    "centered_before_psd": true
+  },
+  "channels": {
+    "Fx": {
+      "distribution_before_truncation": "N(25000, 20000^2)",
+      "peak_unit": "N",
+      "peak_sample_mean": 29414.60038374746,
+      "peak_sample_std_ddof0": 17809.526452652193,
+      "signal_time_mean": 14669.09941215458,
+      "signal_time_std_ddof0": 15068.678332865464,
+      "mean_load_for_separate_static_bias": -14669.09941215458,
+      "physics_direction": "F1沿-X压缩",
+      "PSD_unit": "N^2/Hz",
+      "psd_integral_N2_or_Nm2": 215234468.7057002,
+      "variance_recovery_ratio": 0.9478977626737606,
+      "rows_written": 1925,
+      "file": "Fx_PSD_for_ANSYS.csv"
+    },
+    "Fy": {
+      "distribution_before_truncation": "N(50000, 25000^2)",
+      "peak_unit": "N",
+      "peak_sample_mean": 51576.55660566828,
+      "peak_sample_std_ddof0": 24033.173477715853,
+      "signal_time_mean": 25721.295761787816,
+      "signal_time_std_ddof0": 23439.534738010374,
+      "mean_load_for_separate_static_bias": 25721.295761787816,
+      "physics_direction": "F2沿+Y",
+      "PSD_unit": "N^2/Hz",
+      "psd_integral_N2_or_Nm2": 531464207.6846596,
+      "variance_recovery_ratio": 0.9673330980191036,
+      "rows_written": 1925,
+      "file": "Fy_PSD_for_ANSYS.csv"
+    },
+    "Mx": {
+      "distribution_before_truncation": "N(250, 100^2)",
+      "peak_unit": "N*m",
+      "peak_sample_mean": 250.32364006144618,
+      "peak_sample_std_ddof0": 94.9986715870321,
+      "signal_time_mean": 124.83672439427966,
+      "signal_time_std_ddof0": 105.96447377759455,
+      "mean_load_for_separate_static_bias": 124.83672439427966,
+      "physics_direction": "T绕+X",
+      "PSD_unit": "(N*m)^2/Hz",
+      "psd_integral_N2_or_Nm2": 10865.289435750925,
+      "variance_recovery_ratio": 0.9676554083664869,
+      "rows_written": 1925,
+      "file": "Mx_PSD_for_ANSYS.csv"
+    }
+  }
+}

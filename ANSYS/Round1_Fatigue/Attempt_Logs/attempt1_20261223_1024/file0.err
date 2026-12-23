@@ -1,0 +1,63 @@
+/COM,ANSYS RELEASE 2024 R2           BUILD 24.2      UP20240603       10:24:10
+
+ *** WARNING ***                         CP =       2.562   TIME= 10:24:12
+ Overconstraint may occur for Lagrange multiplier or MPC based contact   
+ algorithm.                                                              
+
+ *** WARNING ***                         CP =       2.562   TIME= 10:24:12
+ Certain contact elements (for example 26542 & 25453) overlap with       
+ other.                                                                  
+
+ *** WARNING ***                         CP =       4.047   TIME= 10:24:12
+ No spectrum solution has been performed, so the modes will not be       
+ combined.  Issue a SOLVE first.                                         
+
+ *** WARNING ***                         CP =       4.172   TIME= 10:24:12
+ No spectrum solution has been performed, so the modes will not be       
+ combined.  Issue a SOLVE first.                                         
+
+ *** WARNING ***                         CP =       4.172   TIME= 10:24:12
+ No spectrum solution has been performed, so the modes will not be       
+ combined.  Issue a SOLVE first.                                         
+
+ *** WARNING ***                         CP =       4.172   TIME= 10:24:12
+ No spectrum solution has been performed, so the modes will not be       
+ combined.  Issue a SOLVE first.                                         
+
+ *** WARNING ***                         CP =       5.891   TIME= 10:24:13
+ Overconstraint may occur for Lagrange multiplier or MPC based contact   
+ algorithm.                                                              
+
+ *** WARNING ***                         CP =       5.891   TIME= 10:24:13
+ Certain contact elements (for example 26542 & 25453) overlap with       
+ other.                                                                  
+
+ *** WARNING ***                         CP =       7.188   TIME= 10:24:14
+ No spectrum solution has been performed, so the modes will not be       
+ combined.  Issue a SOLVE first.                                         
+
+ *** WARNING ***                         CP =       7.281   TIME= 10:24:14
+ No spectrum solution has been performed, so the modes will not be       
+ combined.  Issue a SOLVE first.                                         
+
+ *** WARNING ***                         CP =       7.281   TIME= 10:24:14
+ No spectrum solution has been performed, so the modes will not be       
+ combined.  Issue a SOLVE first.                                         
+
+ *** WARNING ***                         CP =       7.281   TIME= 10:24:14
+ No spectrum solution has been performed, so the modes will not be       
+ combined.  Issue a SOLVE first.                                         
+
+ *** WARNING ***                         CP =       7.281   TIME= 10:24:14
+ SOLVE is not a recognized BEGIN command, abbreviation, or macro.  This  
+ command will be ignored.                                                
+
+ *** WARNING ***                         CP =       7.281   TIME= 10:24:14
+ CEWRITE is not a recognized BEGIN command, abbreviation, or macro.      
+ This command will be ignored.                                           
+
+ *** ERROR ***                           CP =       7.297   TIME= 10:24:14
+ No data sets on file.                                                   
+
+ *** ERROR ***                           CP =       7.297   TIME= 10:24:14
+ Load set not found on result file file.rst.                             
